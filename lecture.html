@@ -304,6 +304,43 @@
           .pil-quick a{flex:1;justify-content:center;box-shadow:none;border:none;border-radius:14px;font-size:0.8rem;padding:0.55rem 0.3rem;}
           .pil-quick a.hi{border-radius:14px;}
         }
+    
+        /* 261129 레이아웃 정돈: 큰 한 문장 + 사진·이력 / 접는 질문 / 구간 여백 통일 / 짙은 구간 */
+        .hero-grid { display:grid; grid-template-columns: minmax(0,1.7fr) minmax(0,1fr); gap:clamp(2rem,5vw,4.5rem); align-items:center; }
+        .hero-text { min-width:0; }
+        .hero-card { background:#fff; border:1px solid #d7eeeb; border-radius:18px; overflow:hidden; box-shadow:0 14px 34px rgba(0,0,0,0.10); }
+        .hero-card img { width:100%; height:auto; max-height:380px; object-fit:cover; object-position:center 18%; display:block; }
+        .hero-card-body { padding:1.1rem 1.3rem 1.3rem; }
+        .hero-card-body b { display:block; font-size:1.25rem; letter-spacing:-0.02em; }
+        .hero-card-body > span { display:block; font-size:0.86rem; color:var(--mint-dark); font-weight:600; margin:0.2rem 0 0.7rem; }
+        .hero-card-body ul { list-style:none; margin:0; padding:0; font-size:0.9rem; color:var(--sub); line-height:1.8; }
+        .hero-card-body li::before { content:"· "; color:var(--mint); font-weight:700; }
+        .lec-hero h1 { font-size:clamp(1.9rem,4.4vw,3.1rem); font-weight:800; line-height:1.24; }
+        section.block { padding: clamp(3.2rem,7vw,5.5rem) 0; }
+        .sec-head h2 { font-size:clamp(1.5rem,3vw,2.1rem); font-weight:800; line-height:1.3; }
+        .sec-head { margin-bottom: clamp(1.8rem,4vw,3rem); }
+        .faq-item { padding:0; }
+        .faq-item summary { list-style:none; cursor:pointer; padding:1.2rem 3rem 1.2rem 1.5rem; position:relative; }
+        .faq-item summary::-webkit-details-marker { display:none; }
+        .faq-item summary::after { content:"+"; position:absolute; right:1.4rem; top:50%; transform:translateY(-50%); font-size:1.5rem; color:var(--mint-dark); font-weight:600; }
+        .faq-item[open] summary::after { content:"−"; }
+        .faq-item summary h3 { margin:0; display:inline; }
+        .faq-item p { padding:0 1.5rem 1.3rem; margin:0; }
+        section.block.dark { background:var(--ink); color:#fff; }
+        section.block.dark .sec-head h2 { color:#fff; }
+        section.block.dark .sec-head p, section.block.dark .pil-eyebrow { color:var(--mint); }
+        section.block.dark .info-table { background:transparent; }
+        section.block.dark .info-table th { background:rgba(255,255,255,0.07); color:var(--mint); border-color:rgba(255,255,255,0.14); }
+        section.block.dark .info-table td { background:transparent; color:rgba(255,255,255,0.88); border-color:rgba(255,255,255,0.14); }
+        section.block.dark .info-table b { color:#fff; }
+        @media (max-width:760px){
+            .hero-grid { grid-template-columns:1fr; gap:1.4rem; }
+            .hero-card { order:-1; display:grid; grid-template-columns:110px 1fr; align-items:center; }
+            .hero-card img { height:100%; max-height:170px; }
+            .lec-hero h1 { font-size:1.9rem; }
+            .sec-head h2 { font-size:1.4rem; }
+            section.block { padding:2.8rem 0; }
+        }
 
 /* [SEARCH:AUTO] 사이트 내 검색 */
 .site-search-btn{background:rgba(255,255,255,.16);border:0;color:#fff;width:38px;height:38px;border-radius:10px;
@@ -334,7 +371,7 @@
 @media(max-width:768px){.site-search-layer{padding:4vh .7rem 1rem}.site-search-btn{margin-left:.4rem;width:34px;height:34px}}
 /* [/SEARCH:AUTO] */
 
-        </style>
+    </style>
     <link rel="icon" type="image/png" sizes="512x512" href="favicon.png">
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -832,6 +869,8 @@
         <!-- HERO -->
         <section class="lec-hero">
             <div class="wrap">
+                <div class="hero-grid">
+                <div class="hero-text">
                 <span class="eyebrow">수의사이자 작가 · 강연가 · 커리어 스토리텔러</span>
                 <h1>동물병원에서, 그리고 강연장에서<br><span class="accent">지금도 두 번 출근하는 사람</span>이 이야기합니다</h1>
                 <p class="lead">
@@ -839,6 +878,22 @@
                     지금은 <b>수의사와 작가·강연가를 함께</b> 하며 다섯 권의 책을 냈고, 전국 학교와 기업·기관에서 <b>진로와 커리어</b>를 이야기합니다.
                     그만두고 떠난 사람의 이야기가 아니라, <b>지금도 현장에서 두 가지 일을 살아내고 있는 사람</b>의 이야기입니다.
                 </p>
+
+                </div>
+                <aside class="hero-card" aria-label="강연자 소개">
+                    <img src="author-profile3.png" alt="박근필 대표 프로필 사진" width="448" height="600" decoding="async">
+                    <div class="hero-card-body">
+                        <b>박근필</b>
+                        <span>수의사 · 작가 · 강연가 · 박근필성장연구소 대표</span>
+                        <ul>
+                            <li>임상 수의사 20년 가까이</li>
+                            <li>저서 5권 (베스트셀러 1위)</li>
+                            <li>전국 초·중·고 진로 특강, 기업·기관 강연</li>
+                            <li>칼럼 연재 매체 26곳</li>
+                        </ul>
+                    </div>
+                </aside>
+                </div>
 
                 <div class="stat-row">
                     <div class="stat-chip"><b><span data-stat="schools">41</span>개교</b><span>전국 초·중·고 진로 특강</span></div>
@@ -1624,7 +1679,7 @@
         </section>
 
         <!-- 진행 안내 -->
-        <section class="block alt">
+        <section class="block dark alt">
             <div class="wrap">
                 <div class="sec-head">
                     <p class="pil-eyebrow">PROCESS</p>
@@ -1654,38 +1709,14 @@
                     <p>섭외 담당자분들이 실제로 가장 많이 물어보신 것들입니다.</p>
                 </div>
                 <div class="faq-list">
-                    <div class="faq-item">
-                        <h3>어떤 대상에게 강연하시나요?</h3>
-                        <p>초·중·고 학생 진로·직업 특강, 교사 대상 교원 연수, 학부모 특강, 기업·공공기관 임직원, 도서관 성인 강좌까지 모두 진행합니다. 550명 규모 특강(유락여중 2·3학년)부터 학급 단위까지 규모를 가리지 않습니다.</p>
-                    </div>
-                    <div class="faq-item">
-                        <h3>강연 시간은 어떻게 되나요?</h3>
-                        <p><b>45~120분</b> 안에서 기관 사정에 맞춰 조절합니다(45분·60분·90분·100분 2회 연속 모두 가능). 연속 과정은 <b>4~6회</b>로 설계하며, 회차마다 산출물이 남도록 만들어 중도 이탈이 적습니다. 현장 상황에 따라 시간 배분은 유동적으로 진행합니다.</p>
-                    </div>
-                    <div class="faq-item">
-                        <h3>어느 지역까지 출강하시나요?</h3>
-                        <p>부산 거주이며 전국 출강 가능합니다. 서울·인천·충북·경남 등 진행 이력이 있고, 비대면 줌 강연도 진행합니다.</p>
-                    </div>
-                    <div class="faq-item">
-                        <h3>부산에서 진로 특강 강사를 찾고 있습니다. 어떤 분인가요?</h3>
-                        <p>부산에 사는 현직 수의사이자 작가·커리어 스토리텔러 박근필은 전국 초·중·고 42개교에서 진로·직업 특강을 했습니다. 부산에서는 부산영상예술고등학교 전교생 414명, 유락여자중학교 2·3학년 550명(학년별로 나눠 진행), 부산시청소년자립지원관 진로 특강, 부산시청 공무원 200여 명 북세미나를 진행했습니다. 수의사로 일하다 작가·강연가가 된 길을 직접 걸어온 사람이라, 학생들에게 직업을 직업명이 아니라 그 일을 살아가는 사람의 이야기로 들려줍니다. 강연 기록은 <a href="lecture-news.html">「강연 현장 기록」</a> 페이지에서 볼 수 있습니다.</p>
-                    </div>
-                    <div class="faq-item">
-                        <h3>강연료는 어떻게 되나요?</h3>
-                        <p>기관 예산과 대상·시간·규모에 맞춰 협의합니다. 예산 범위를 알려주시면 그에 맞는 구성으로 제안해 드립니다. 기관 기준 단가가 정해져 있는 경우 그에 따릅니다.</p>
-                    </div>
-                    <div class="faq-item">
-                        <h3>어떤 주제로 강연하시나요?</h3>
-                        <p>독서·문해력, 글쓰기, 책쓰기, 퍼스널 브랜딩, 진로·직업 탐색, 펫로스 치유 글쓰기를 다룹니다. 대표 강연은 「직장인을 넘어, 직업인으로 — 대체 불가능한 인재 되기」입니다.</p>
-                    </div>
-                    <div class="faq-item">
-                        <h3>섭외는 어떤 절차로 진행되나요?</h3>
-                        <p>문의 접수 → 주제·대상·시간 협의 → 구성안 제안 → 확정 순으로 진행합니다. 기관 서식 강의계획서 작성이 가능하고 자료는 사전 발송해 드립니다.</p>
-                    </div>
-                    <div class="faq-item">
-                        <h3>수의사인데 왜 진로·커리어 강연을 하시나요?</h3>
-                        <p>마흔에 번아웃으로 운영하던 동물병원을 정리하고 독서와 글쓰기로 다시 시작했습니다. 커리어 전환을 이론으로 배운 사람이 아니라 통과한 사람입니다. 지금도 수의사와 작가·강연가를 함께 하고 있습니다.</p>
-                    </div>
+                    <details class="faq-item"><summary><h3>어떤 대상에게 강연하시나요?</h3></summary><p>초·중·고 학생 진로·직업 특강, 교사 대상 교원 연수, 학부모 특강, 기업·공공기관 임직원, 도서관 성인 강좌까지 모두 진행합니다. 550명 규모 특강(유락여중 2·3학년)부터 학급 단위까지 규모를 가리지 않습니다.</p></details>
+                    <details class="faq-item"><summary><h3>강연 시간은 어떻게 되나요?</h3></summary><p><b>45~120분</b> 안에서 기관 사정에 맞춰 조절합니다(45분·60분·90분·100분 2회 연속 모두 가능). 연속 과정은 <b>4~6회</b>로 설계하며, 회차마다 산출물이 남도록 만들어 중도 이탈이 적습니다. 현장 상황에 따라 시간 배분은 유동적으로 진행합니다.</p></details>
+                    <details class="faq-item"><summary><h3>어느 지역까지 출강하시나요?</h3></summary><p>부산 거주이며 전국 출강 가능합니다. 서울·인천·충북·경남 등 진행 이력이 있고, 비대면 줌 강연도 진행합니다.</p></details>
+                    <details class="faq-item"><summary><h3>부산에서 진로 특강 강사를 찾고 있습니다. 어떤 분인가요?</h3></summary><p>부산에 사는 현직 수의사이자 작가·커리어 스토리텔러 박근필은 전국 초·중·고 42개교에서 진로·직업 특강을 했습니다. 부산에서는 부산영상예술고등학교 전교생 414명, 유락여자중학교 2·3학년 550명(학년별로 나눠 진행), 부산시청소년자립지원관 진로 특강, 부산시청 공무원 200여 명 북세미나를 진행했습니다. 수의사로 일하다 작가·강연가가 된 길을 직접 걸어온 사람이라, 학생들에게 직업을 직업명이 아니라 그 일을 살아가는 사람의 이야기로 들려줍니다. 강연 기록은 <a href="lecture-news.html">「강연 현장 기록」</a> 페이지에서 볼 수 있습니다.</p></details>
+                    <details class="faq-item"><summary><h3>강연료는 어떻게 되나요?</h3></summary><p>기관 예산과 대상·시간·규모에 맞춰 협의합니다. 예산 범위를 알려주시면 그에 맞는 구성으로 제안해 드립니다. 기관 기준 단가가 정해져 있는 경우 그에 따릅니다.</p></details>
+                    <details class="faq-item"><summary><h3>어떤 주제로 강연하시나요?</h3></summary><p>독서·문해력, 글쓰기, 책쓰기, 퍼스널 브랜딩, 진로·직업 탐색, 펫로스 치유 글쓰기를 다룹니다. 대표 강연은 「직장인을 넘어, 직업인으로 — 대체 불가능한 인재 되기」입니다.</p></details>
+                    <details class="faq-item"><summary><h3>섭외는 어떤 절차로 진행되나요?</h3></summary><p>문의 접수 → 주제·대상·시간 협의 → 구성안 제안 → 확정 순으로 진행합니다. 기관 서식 강의계획서 작성이 가능하고 자료는 사전 발송해 드립니다.</p></details>
+                    <details class="faq-item"><summary><h3>수의사인데 왜 진로·커리어 강연을 하시나요?</h3></summary><p>마흔에 번아웃으로 운영하던 동물병원을 정리하고 독서와 글쓰기로 다시 시작했습니다. 커리어 전환을 이론으로 배운 사람이 아니라 통과한 사람입니다. 지금도 수의사와 작가·강연가를 함께 하고 있습니다.</p></details>
                 </div>
             </div>
         </section>
