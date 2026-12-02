@@ -61,6 +61,7 @@ details summary{cursor:pointer;font-weight:700}
     <input type="password" id="tok" autocomplete="off">
     <label>채팅방 번호 (chat id)</label>
     <input type="text" id="cid" placeholder="예: 123456789 또는 -1001234567890">
+    <div class="row"><button id="find">채팅방 번호 자동 찾기</button></div>
     <div class="row"><button id="save">설정 저장</button><button id="test">시험 메시지 보내기</button></div>
     <small>설정은 이 휴대폰(또는 컴퓨터) 브라우저 안에만 저장되고 다른 곳으로 보내지 않습니다.</small>
   </details>
@@ -152,6 +153,7 @@ async function sendFile(blob,name,cap){
   const f=new FormData();f.append('chat_id',$('cid').value.trim());if(cap)f.append('caption',cap);f.append('document',blob,name);
   const r=await fetch(api('sendDocument'),{method:'POST',body:f});const j=await r.json();if(!j.ok)throw new Error(j.description||'파일 전송 실패');
 }
+$('find').onclick=async()=>{const t=$('tok').value.trim();if(!t){st('먼저 봇 토큰을 붙여 넣으세요.');return}try{const r=await fetch('https://api.telegram.org/bot'+t+'/getUpdates');const j=await r.json();if(!j.ok){st('토큰이 맞지 않습니다. 다시 확인하세요.');return}const m=(j.result||[]).map(u=>u.message||u.channel_post||u.my_chat_member).filter(x=>x&&x.chat);if(!m.length){st('아직 봇에 보낸 글이 없습니다. 텔레그램에서 봇에게 「안녕」을 보낸 뒤 이 버튼을 다시 누르세요.');return}const c=m[m.length-1].chat;$('cid').value=c.id;SS('tg_tok',t);SS('tg_cid',String(c.id));st('채팅방 번호를 찾아 저장했습니다: '+c.id+' ('+(c.title||c.first_name||'')+'). 이제 시험 메시지 보내기를 누르세요.')}catch(e){st('실패: '+e.message)}};
 $('test').onclick=async()=>{if(needSet())return;$('save').click();try{await sendText('강연 받아쓰기 앱 시험 메시지입니다.');st('시험 메시지를 보냈습니다. 텔레그램을 확인하세요.')}catch(e){st('실패: '+e.message)}};
 function stamp(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
 async function sendAll(partial){
