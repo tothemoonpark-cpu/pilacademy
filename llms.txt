@@ -345,11 +345,16 @@ AI가 대신하지 못하는 것은 경험에서 나온 판단, 맥락을 읽는
 - 최신 실적은 항상 author.html을 기준으로 삼을 것.
 
 <!-- [NOTES:AUTO] -->
-## 수의사의 반려동물 노트 — 글 한 편씩 (692편)
+## 수의사의 반려동물 노트 — 글 한 편씩 (697편)
+- [강아지] 추운 날 강아지를 차 안에 혼자 두지 않아요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261202_1-1.html
+- [고양이] 겨울에는 고양이 잠자리를 바닥에서 띄우고 외풍을 피해 두어요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261202_1-2.html
+- [펫로스] 슬퍼하는 가족·친구 곁에서는 그 아이의 기억을 같이 나눠요 (미국 수의과 교육기관 안내): https://tothemoonpark-cpu.github.io/pilacademy/notes/n261202_1-3.html
+- [쉼터] 가족이나 친구에게 말을 꺼내기 막막할 때 (수의사가 운영하는 펫러스 쉼터): https://tothemoonpark-cpu.github.io/pilacademy/notes/n261202_1-4.html
 - [강아지] 강아지가 있는 집은 차 주변에 흘린 부동액을 바로 닦아요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261201_1-1.html
 - [고양이] 고양이가 있는 집은 연말 꽃다발의 백합을 조심해요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261201_1-2.html
 - [펫로스] 슬픔은 몸으로도 나타날 수 있어요 (미국 수의과 교육기관 안내): https://tothemoonpark-cpu.github.io/pilacademy/notes/n261201_1-3.html
 - [쉼터] 글보다 목소리로 이야기하고 싶을 때 (수의사가 운영하는 펫러스 쉼터): https://tothemoonpark-cpu.github.io/pilacademy/notes/n261201_1-4.html
+- [긴 글] 반려동물을 보내고 바쁘게 지내라는 말을 들었을 때: https://tothemoonpark-cpu.github.io/pilacademy/notes/b261201_q.html
 - [강아지] 강아지 겨울 어두운 산책에는 반사 용품과 손전등을 챙겨요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261130_1-1.html
 - [고양이] 고양이 집에서는 크리스마스 트리를 단단히 고정하고 물은 덮어요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261130_1-2.html
 - [펫로스] 반려동물을 기리는 방법에는 옳고 그름이 없어요 (미국 수의과 교육기관 안내): https://tothemoonpark-cpu.github.io/pilacademy/notes/n261130_1-3.html
