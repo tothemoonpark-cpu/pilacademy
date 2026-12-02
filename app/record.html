@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>강연 녹음 받아쓰기</title>
+<style>
+:root{--bg:#f6f4ef;--ink:#1f2933;--sub:#6b7280;--acc:#c2410c;--ok:#15803d;--card:#fff;--line:#e5e0d6}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;background:var(--bg);color:var(--ink);padding:16px;max-width:720px;margin:0 auto}
+h1{font-size:20px;margin:4px 0 12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+label{display:block;font-size:13px;color:var(--sub);margin:8px 0 4px}
+input[type=text],input[type=password]{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;font-size:15px}
+textarea{width:100%;min-height:260px;padding:10px;border:1px solid var(--line);border-radius:8px;font-size:16px;line-height:1.6;font-family:inherit}
+button{font-family:inherit;font-size:16px;border:0;border-radius:12px;padding:14px 18px;cursor:pointer}
+#rec{width:100%;font-size:20px;padding:20px;background:var(--acc);color:#fff;font-weight:700}
+#rec.on{background:#991b1b}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.row button{flex:1;background:#e7e2d6;color:var(--ink)}
+.row button.pri{background:var(--ok);color:#fff}
+#st{font-size:14px;color:var(--sub);margin:8px 0;min-height:20px}
+#timer{font-size:28px;font-weight:700;text-align:center;font-variant-numeric:tabular-nums}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:#bbb;margin-right:6px}
+.dot.on{background:#dc2626;animation:b 1s infinite}
+@keyframes b{50%{opacity:.2}}
+small{color:var(--sub)}
+details summary{cursor:pointer;font-weight:700}
+</style>
+</head>
+<body>
+<h1>강연 녹음 받아쓰기</h1>
+
+<div class="card">
+  <div id="timer"><span class="dot" id="dot"></span><span id="tm">00:00:00</span></div>
+  <div id="st">준비됨. 아래 빨간 버튼을 누르면 녹음과 받아쓰기가 함께 시작됩니다.</div>
+  <button id="rec">● 녹음 시작</button>
+  <div class="row">
+    <button id="send" class="pri">텔레그램으로 전문 보내기</button>
+    <button id="mid">중간 전송</button>
+  </div>
+</div>
+
+<div class="card">
+  <label>강연 제목 (전송 글의 첫 줄과 파일 이름에 들어갑니다)</label>
+  <input type="text" id="title" placeholder="예: 2026-12-02 점촌도서관 가은분관">
+  <label>받아쓴 글 (녹음 중에도 고칠 수 있습니다)</label>
+  <textarea id="txt"></textarea>
+  <div class="row">
+    <button id="copy">글 복사</button>
+    <button id="dl">글 파일 저장</button>
+    <button id="dla">녹음 파일 저장</button>
+  </div>
+</div>
+
+<div class="card">
+  <details id="setbox">
+    <summary>텔레그램 설정 (처음 한 번만)</summary>
+    <label>봇 토큰 (BotFather가 알려 준 긴 글자)</label>
+    <input type="password" id="tok" autocomplete="off">
+    <label>채팅방 번호 (chat id)</label>
+    <input type="text" id="cid" placeholder="예: 123456789 또는 -1001234567890">
+    <div class="row"><button id="save">설정 저장</button><button id="test">시험 메시지 보내기</button></div>
+    <small>설정은 이 휴대폰(또는 컴퓨터) 브라우저 안에만 저장되고 다른 곳으로 보내지 않습니다.</small>
+  </details>
+</div>
+
+<div class="card"><small>
+사용법: ① 설정을 한 번 저장 ② 빨간 버튼으로 녹음 시작 ③ 강연이 끝나면 같은 버튼으로 멈춤 ④ 「텔레그램으로 전문 보내기」.<br>
+화면을 꺼도 되도록 화면 꺼짐 방지를 켜 둡니다. 크롬(안드로이드·컴퓨터)에서 가장 잘 됩니다. 마이크 사용을 허용해 주세요.<br>
+받아쓰기가 중간에 끊기면 자동으로 다시 이어 붙고, 녹음 원본도 함께 보관해 필요하면 파일로 보낼 수 있습니다.
+</small></div>
+
+<script>
+const $=id=>document.getElementById(id);
+const LS=k=>{try{return localStorage.getItem(k)||''}catch(e){return ''}};
+const SS=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+$('tok').value=LS('tg_tok');$('cid').value=LS('tg_cid');$('title').value=LS('lec_title');
+if(!LS('tg_tok'))$('setbox').open=true;
+let recog=null,media=null,chunks=[],stream=null,recording=false,t0=0,tick=null,base='',wake=null,audioBlob=null,lastFinal='';
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+function st(m){$('st').textContent=m}
+function fmt(s){const h=Math.floor(s/3600),m=Math.floor(s%3600/60);s=s%60;return [h,m,s].map(x=>String(x).padStart(2,'0')).join(':')}
+
+// 임시저장(앱이 꺼져도 글이 남도록)
+setInterval(()=>{if($('txt').value)SS('lec_draft',$('txt').value)},4000);
+if(LS('lec_draft')&&!$('txt').value){$('txt').value=LS('lec_draft');st('지난번 받아쓴 글을 불러왔습니다. 새로 시작하려면 글칸을 비우고 녹음하세요.')}
+$('title').addEventListener('input',()=>SS('lec_title',$('title').value));
+
+function startRecog(){
+  if(!SR){st('이 브라우저는 받아쓰기를 지원하지 않습니다. 크롬을 써 주세요. 녹음은 계속됩니다.');return}
+  recog=new SR();recog.lang='ko-KR';recog.continuous=true;recog.interimResults=true;recog.maxAlternatives=1;
+  let interimStart=base;
+  recog.onresult=e=>{
+    let fin='',itm='';
+    for(let i=e.resultIndex;i<e.results.length;i++){
+      const r=e.results[i];
+      if(r.isFinal)fin+=r[0].transcript.trim()+'\n';else itm+=r[0].transcript;
+    }
+    if(fin){base+=fin;}
+    $('txt').value=base+itm;
+    $('txt').scrollTop=$('txt').scrollHeight;
+  };
+  recog.onerror=e=>{if(e.error==='not-allowed'||e.error==='service-not-allowed'){st('마이크 사용이 막혀 있습니다. 주소창 왼쪽 자물쇠에서 마이크를 허용해 주세요.');recording=false}};
+  recog.onend=()=>{ // 끊기면 바로 다시 시작
+    if(recording){ base=$('txt').value.replace(/\s*$/,'')+'\n'; try{recog.start()}catch(e){setTimeout(()=>{if(recording)startRecog()},500)} }
+  };
+  try{recog.start()}catch(e){}
+}
+
+async function start(){
+  try{
+    stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:true}});
+  }catch(e){st('마이크를 열 수 없습니다: 마이크 사용을 허용해 주세요.');return}
+  chunks=[];audioBlob=null;
+  try{
+    media=new MediaRecorder(stream,{audioBitsPerSecond:32000});
+    media.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};
+    media.start(10000);
+  }catch(e){media=null}
+  base=$('txt').value?($('txt').value.replace(/\s*$/,'')+'\n'):'';
+  recording=true;t0=Date.now();
+  tick=setInterval(()=>{$('tm').textContent=fmt(Math.floor((Date.now()-t0)/1000))},500);
+  $('rec').textContent='■ 녹음 끝내기';$('rec').classList.add('on');$('dot').classList.add('on');
+  st('녹음하며 받아쓰는 중입니다. 화면은 꺼져도 됩니다.');
+  startRecog();
+  try{wake=await navigator.wakeLock.request('screen')}catch(e){}
+}
+function stop(){
+  recording=false;clearInterval(tick);
+  try{recog&&recog.stop()}catch(e){}
+  if(media&&media.state!=='inactive'){media.onstop=()=>{audioBlob=new Blob(chunks,{type:media.mimeType||'audio/webm'});};media.stop()}
+  if(stream)stream.getTracks().forEach(t=>t.stop());
+  try{wake&&wake.release()}catch(e){}
+  $('rec').textContent='● 녹음 시작';$('rec').classList.remove('on');$('dot').classList.remove('on');
+  SS('lec_draft',$('txt').value);
+  st('멈췄습니다. 글을 훑어보고 「텔레그램으로 전문 보내기」를 누르세요.');
+}
+$('rec').onclick=()=>recording?stop():start();
+document.addEventListener('visibilitychange',async()=>{if(recording&&document.visibilityState==='visible'){try{wake=await navigator.wakeLock.request('screen')}catch(e){}}});
+
+// ---- 텔레그램 ----
+const api=m=>'https://api.telegram.org/bot'+$('tok').value.trim()+'/'+m;
+function needSet(){if(!$('tok').value.trim()||!$('cid').value.trim()){st('텔레그램 설정(봇 토큰, 채팅방 번호)을 먼저 넣고 저장해 주세요.');$('setbox').open=true;return true}return false}
+$('save').onclick=()=>{SS('tg_tok',$('tok').value.trim());SS('tg_cid',$('cid').value.trim());st('설정을 저장했습니다.')};
+async function sendText(t){
+  const r=await fetch(api('sendMessage'),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({chat_id:$('cid').value.trim(),text:t})});
+  const j=await r.json();if(!j.ok)throw new Error(j.description||'전송 실패');
+}
+async function sendFile(blob,name,cap){
+  const f=new FormData();f.append('chat_id',$('cid').value.trim());if(cap)f.append('caption',cap);f.append('document',blob,name);
+  const r=await fetch(api('sendDocument'),{method:'POST',body:f});const j=await r.json();if(!j.ok)throw new Error(j.description||'파일 전송 실패');
+}
+$('test').onclick=async()=>{if(needSet())return;$('save').click();try{await sendText('강연 받아쓰기 앱 시험 메시지입니다.');st('시험 메시지를 보냈습니다. 텔레그램을 확인하세요.')}catch(e){st('실패: '+e.message)}};
+function stamp(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+async function sendAll(partial){
+  if(needSet())return;$('save').click();
+  const text=$('txt').value.trim();if(!text){st('보낼 글이 없습니다.');return}
+  const title=$('title').value.trim()||('강연 '+stamp());
+  const head=(partial?'[중간 전송] ':'[전문] ')+title+'\n글자 수 '+text.length.toLocaleString()+'자\n';
+  try{
+    st('전송 중입니다…');
+    await sendFile(new Blob([title+'\n\n'+text],{type:'text/plain;charset=utf-8'}),title.replace(/[\\/:*?"<>|]/g,'_')+(partial?'_중간':'')+'.txt',head);
+    // 본문도 메시지로(4000자씩)
+    const full=head+'\n'+text;
+    for(let i=0;i<full.length;i+=3900){await sendText(full.slice(i,i+3900))}
+    if(!partial&&audioBlob&&audioBlob.size<49*1024*1024){
+      st('녹음 원본도 보내는 중입니다…');
+      await sendFile(audioBlob,title.replace(/[\\/:*?"<>|]/g,'_')+'.webm','녹음 원본');
+    }
+    st('텔레그램으로 보냈습니다. ('+text.length.toLocaleString()+'자)');
+  }catch(e){st('전송 실패: '+e.message+' / 설정을 확인하거나 「글 복사」로 직접 붙여 넣으세요.')}
+}
+$('send').onclick=async()=>{if(recording)stop();await new Promise(r=>setTimeout(r,800));sendAll(false)};
+$('mid').onclick=()=>sendAll(true);
+
+// ---- 저장·복사 ----
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('txt').value);st('복사했습니다.')}catch(e){$('txt').select();document.execCommand('copy');st('복사했습니다.')}};
+function dlBlob(b,n){const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=n;a.click()}
+$('dl').onclick=()=>dlBlob(new Blob([$('txt').value],{type:'text/plain;charset=utf-8'}),($('title').value||'강연')+'.txt');
+$('dla').onclick=()=>{if(!audioBlob&&chunks.length)audioBlob=new Blob(chunks,{type:'audio/webm'});if(!audioBlob){st('저장할 녹음이 없습니다.');return}dlBlob(audioBlob,($('title').value||'강연')+'.webm')};
+</script>
+</body>
+</html>
