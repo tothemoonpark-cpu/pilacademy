@@ -346,11 +346,16 @@ AI가 대신하지 못하는 것은 경험에서 나온 판단, 맥락을 읽는
 - 최신 실적은 항상 author.html을 기준으로 삼을 것.
 
 <!-- [NOTES:AUTO] -->
-## 수의사의 반려동물 노트 — 글 한 편씩 (712편)
+## 수의사의 반려동물 노트 — 글 한 편씩 (717편)
+- [강아지] 눈길 산책 뒤에는 강아지 발부터 닦아 주세요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261206_1-1.html
+- [고양이] 연말 꽃다발에 백합이 있다면 고양이 집에는 들이지 않아요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261206_1-2.html
+- [펫로스] 새 반려동물을 맞이할 때 죄책감이 든다면: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261206_1-3.html
+- [쉼터] 쉼터에 남긴 글을 지우고 싶어질 때: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261206_1-4.html
 - [강아지] 연말 케이크·빵 속 건포도는 강아지에게 주지 않아요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261205_1-1.html
 - [고양이] 손님이 오는 날 고양이가 쉴 조용한 방을 마련해요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261205_1-2.html
 - [펫로스] 「더 일찍 알아챘어야 했는데」 하는 죄책감이 올라올 때: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261205_1-3.html
 - [쉼터] 내 글이 다른 곳에 소개되는지 궁금할 때: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261205_1-4.html
+- [긴 글] 「더 일찍 알아챘어야 했는데」, 자책이 올라올 때: https://tothemoonpark-cpu.github.io/pilacademy/notes/b261205_q.html
 - [강아지] 난로나 히터 곁에서는 강아지와 거리를 두어요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261204_1-1.html
 - [고양이] 겨울에는 고양이가 들어가지 않게 건조기 문을 닫아 두어요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261204_1-2.html
 - [펫로스] 연말에 떠난 아이 이야기를 가족과 나눌 수 있어요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261204_1-3.html
