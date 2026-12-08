@@ -347,11 +347,16 @@ AI가 대신하지 못하는 것은 경험에서 나온 판단, 맥락을 읽는
 - 최신 실적은 항상 author.html을 기준으로 삼을 것.
 
 <!-- [NOTES:AUTO] -->
-## 수의사의 반려동물 노트 — 글 한 편씩 (722편)
+## 수의사의 반려동물 노트 — 글 한 편씩 (727편)
+- [강아지] 연말 장식 전선·건전지는 강아지 발이 닿지 않는 곳에 두어요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261208_1-1.html
+- [고양이] 고양이 집에서는 반짝이 줄 장식을 쓰지 않아요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261208_1-2.html
+- [펫로스] 함께 살던 반려동물이 떠난 뒤, 남은 반려동물의 행동이 달라질 수 있어요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261208_1-3.html
+- [쉼터] 쉼터 글을 신고하거나 급하게 내리고 싶을 때: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261208_1-4.html
 - [강아지] 겨울에는 강아지 털을 피부까지 밀지 않아요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261207_1-1.html
 - [고양이] 겨울에 고양이 밥을 더 줘야 할까요, 체중부터 재 보세요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261207_1-2.html
 - [펫로스] 반려동물이 떠난 이야기를 자녀와 함께 나눠도 괜찮아요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261207_1-3.html
 - [쉼터] 쉼터에서는 다른 분의 슬픔을 재거나 비교하지 않아요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261207_1-4.html
+- [긴 글] 반려동물을 보낸 가족·친구 곁에서, 어떤 말을 건넬까요: https://tothemoonpark-cpu.github.io/pilacademy/notes/b261207_q.html
 - [강아지] 눈길 산책 뒤에는 강아지 발부터 닦아 주세요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261206_1-1.html
 - [고양이] 연말 꽃다발에 백합이 있다면 고양이 집에는 들이지 않아요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261206_1-2.html
 - [펫로스] 새 반려동물을 맞이할 때 죄책감이 든다면: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261206_1-3.html
