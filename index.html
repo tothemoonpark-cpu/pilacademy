@@ -76,11 +76,12 @@
         .hero-stats .num { font-size: 1.6rem; font-weight: 700; color: var(--ink); letter-spacing: -0.02em; }
         .hero-stats .lab { font-size: 0.8rem; color: var(--sub); margin-top: 0.2rem; }
 
-        .hero-gov { display:flex; align-items:center; gap:.9rem; margin:1.1rem 0 0; padding:.8rem 1rem; border-radius:14px; background:var(--mint-soft); border:1.5px solid var(--mint-dark); text-decoration:none; color:var(--ink); }
-        .hero-gov img { width:96px; height:72px; object-fit:cover; border-radius:10px; flex:0 0 auto; }
-        .hero-gov-t { font-size:.88rem; line-height:1.55; color:var(--sub); text-align:left; }
-        .hero-gov-t b { font-size:1.02rem; color:var(--ink); }
-        .hero-gov-t u { color:var(--mint-dark); font-weight:700; margin-left:.3rem; }
+        .hero-gov { display:block; position:relative; margin:1.3rem 0 0; padding:0; overflow:hidden; border-radius:18px; background:#fff; border:3px solid var(--mint-dark); box-shadow:0 10px 28px rgba(0,0,0,.16); text-decoration:none; color:var(--ink); }
+        .hero-gov img { display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; border-radius:0; }
+        .hero-gov-badge { position:absolute; top:12px; left:12px; background:#d62f2f; color:#fff; font-weight:800; font-size:.95rem; padding:.35rem .85rem; border-radius:999px; box-shadow:0 2px 8px rgba(0,0,0,.3); }
+        .hero-gov-t { display:block; padding:1rem 1.2rem 1.15rem; text-align:left; font-size:.95rem; line-height:1.55; color:var(--sub); }
+        .hero-gov-t b { display:block; font-size:1.5rem; line-height:1.35; color:var(--ink); margin-bottom:.25rem; }
+        .hero-gov-t u { display:inline-block; margin-top:.6rem; background:var(--mint-dark); color:#fff; font-weight:800; padding:.5rem 1.1rem; border-radius:999px; text-decoration:none; }
         .hero-proof { font-size: 0.88rem; color: var(--sub); line-height: 1.7; margin-top: 1.1rem; padding-top: 1rem; border-top: 1px dashed var(--line); }
         .hero-cta { display: flex; gap: 0.7rem; margin-top: 1.4rem; flex-wrap: wrap; }
         .voice-band { background:#fff; padding:2.4rem 1.5rem 2.8rem; }
@@ -839,8 +840,9 @@
                          ⛔ 전부 「예정」 명시 (정본표기_기계대장.json) -->
                     <span class="hero-sep" hidden>.</span>
                     <a class="hero-gov" href="corporate.html" aria-label="부산시청 공무원 200여 명 대상 저자 특강 보기">
-                        <img src="photo-busancity.jpg" alt="부산시청 저자 초청 북세미나 공무원 200여 명" width="96" height="72" loading="lazy">
-                        <span class="hero-gov-t"><b>부산시청 공무원 200여 명 대상 저자 특강</b><br>북코스모스 주최 저자 초청 북세미나 · 2025.9.17 <u>기업·공공기관 강연 보기</u></span>
+                        <img src="photo-busancity.jpg" alt="부산시청 저자 초청 북세미나 공무원 200여 명" width="1200" height="900" loading="eager">
+                        <span class="hero-gov-badge">공공기관 강연 실적</span>
+                        <span class="hero-gov-t"><b>부산시청 공무원 200여 명 대상 저자 특강</b>북코스모스 주최 저자 초청 북세미나 · 2025.9.17<br><u>기업·공공기관 강연 보기 →</u></span>
                     </a>
                     <p class="hero-proof"><b>한 번 부른 곳이 다시 부르고, 다른 곳에 소개합니다.</b><br>
                     <b>ONN TV 〈신비한 동물 사전〉 고정 출연</b>(1회 2026.8.30 방영 · 2회 9.27 방영 · <b>3회 10.11 방영</b>) · <b>한국시니어TV 〈생각을 바꾸는 시간, S클래스〉</b> 2부작(1부 8.31 방영 · 2부 9.7 방영) · <b><a href="https://www.youtube.com/watch?v=7NgkYHHt47c" target="_blank" rel="noopener">온토리TV 「반려동물 떠나보낸 뒤 자책하는 분들께, 수의사가 건넨 한마디」</a></b>(2026.9.15 공개) · <b><a href="https://www.youtube.com/watch?v=DZx1yekBATk" target="_blank" rel="noopener">〈시선을,담다〉 「누구나 저마다의 영화 속 주인공으로 살아간다 EP01」</a></b>(2026.11.28 공개) · <b><a href="https://www.youtube.com/watch?v=GSN33Bh3QgQ" target="_blank" rel="noopener">호오컨설팅 〈호오인사이트〉 「펫로스 증후군, 어디까지가 자연스러운 반응일까? 수의사가 전하는 펫로스 슬픔 치유법」</a></b>(2026.11.14 공개)<br>
