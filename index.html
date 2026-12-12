@@ -70,10 +70,11 @@
         .hero h1 .accent { color: var(--mint-dark); }
         .hero-text > p { font-size: 0.98rem; color: var(--sub); }
 
-        .hero-stats { display: flex; align-items: stretch; margin: 1.8rem 0 0; flex-wrap: wrap; }
-        .hero-stats .stat { padding: 0 1.4rem; }
-        .hero-stats .stat:first-child { padding-left: 0; }
-        .hero-stats .stat + .stat { border-left: 1px solid var(--line); }
+        /* 2026-12-12 대표님 지적: 6칸이 줄마다 폭이 달라 어긋남 → 3열 같은 폭 격자(윗줄·아랫줄 세로선·글자 시작선 일치) */
+        .hero-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem 0; align-items: stretch; margin: 1.8rem 0 0; }
+        .hero-stats .stat { padding: 0 1.2rem; }
+        .hero-stats .stat:nth-child(3n+1) { padding-left: 0; }
+        .hero-stats .stat:nth-child(3n+2), .hero-stats .stat:nth-child(3n) { border-left: 1px solid var(--line); }
         .hero-stats .num { font-size: 1.6rem; font-weight: 700; color: var(--ink); letter-spacing: -0.02em; }
         .hero-stats .lab { font-size: 0.8rem; color: var(--sub); margin-top: 0.2rem; }
 
@@ -209,6 +210,8 @@
             .hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem 0; width: 100%; }
             .hero-stats .stat { padding: 0.7rem 0.9rem; border-left: none !important; background: var(--mint-soft); border-radius: 14px; text-align: center; }
             .hero-stats .stat:first-child { padding-left: 0.9rem; }
+            .hero-stats .stat:nth-child(3n+1) { padding-left: 0.9rem; }
+            .hero-stats .stat:nth-child(3n+2), .hero-stats .stat:nth-child(3n) { padding-left: 0.9rem; }
             .hero-stats .num { font-size:1.25rem; }
             .hero-stats .lab { font-size: 0.8rem; }
             .hero-proof { text-align: left; }
