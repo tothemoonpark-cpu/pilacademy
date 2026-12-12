@@ -316,6 +316,17 @@
         .hero-card-body > span { display:block; font-size:0.86rem; color:var(--mint-dark); font-weight:600; margin:0.2rem 0 0.7rem; }
         .hero-card-body ul { list-style:none; margin:0; padding:0; font-size:0.9rem; color:var(--sub); line-height:1.8; }
         .hero-card-body li::before { content:"· "; color:var(--mint); font-weight:700; }
+        /* 2026-12-12 대표님 지시: 정갈·정돈·밸런스 — 소개 글 칸과 프로필 카드를 같은 높이로, 숫자 칩·버튼은 전체 폭을 같은 칸으로 나눠 좌우 끝선 일치 */
+        @media (min-width: 901px) {
+            .hero-grid { align-items: stretch; }
+            .hero-card { display: flex; flex-direction: column; }
+            .hero-card img { flex: 1 1 0; min-height: 260px; max-height: none; height: 0; object-fit: cover; object-position: center 15%; }
+            .hero-card-body { flex: 0 0 auto; }
+            .stat-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.9rem; }
+            .stat-chip { text-align: center; padding: 0.85rem 0.6rem; }
+            .hero-cta { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.7rem; }
+            .hero-cta a { width: 100%; justify-content: center; text-align: center; box-sizing: border-box; }
+        }
         .lec-hero h1 { font-size:clamp(1.9rem,4.4vw,3.1rem); font-weight:800; line-height:1.24; }
         section.block { padding: clamp(3.2rem,7vw,5.5rem) 0; }
         .sec-head h2 { font-size:clamp(1.5rem,3vw,2.1rem); font-weight:800; line-height:1.3; }
