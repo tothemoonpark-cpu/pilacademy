@@ -86,6 +86,21 @@
         .hero-gov-t u { display:inline-block; margin-top:.6rem; background:var(--mint-dark); color:#fff; font-weight:800; padding:.5rem 1.1rem; border-radius:999px; text-decoration:none; }
         .hero-proof { font-size: 0.88rem; color: var(--sub); line-height: 1.7; margin-top: 1.1rem; padding-top: 1rem; border-top: 1px dashed var(--line); }
         .hero-cta { display: flex; gap: 0.7rem; margin-top: 1.4rem; flex-wrap: wrap; }
+        /* 2026-12-12 대표님 지시(정갈·정돈·밸런스): 왼쪽 영상 칸 아래가 텅 비던 것을 3단 격자로 — 위: 영상|제목·숫자 / 가운데: 공공기관 카드|증거 글 / 아래: 버튼 전체 폭 한 줄 */
+        @media (min-width: 901px) {
+            .hero-grid { align-items: stretch; row-gap: 1.6rem; }
+            .hero-text { display: contents; }
+            .hero-media { grid-column: 1; grid-row: 1 / span 4; position: static; align-self: start; }
+            .hero-text > .eyebrow, .hero-text > h1, .hero-text > p, .hero-text > .hero-stats { grid-column: 2; }
+            .hero-text > .eyebrow { grid-row: 1; margin-bottom: 0; }
+            .hero-text > h1 { grid-row: 2; margin-bottom: 0; }
+            .hero-text > p:not(.hero-proof) { grid-row: 3; margin: 0; }
+            .hero-text > .hero-stats { grid-row: 4; margin-top: 0.4rem; }
+            .hero-text > .hero-gov { grid-column: 1; grid-row: 5; margin: 0; }
+            .hero-text > .hero-proof { grid-column: 2; grid-row: 5; margin: 0; align-self: center; }
+            .hero-text > .hero-cta { grid-column: 1 / -1; grid-row: 6; display: grid; grid-template-columns: repeat(6, 1fr); margin-top: 0; }
+            .hero-text > .hero-cta a { width: 100%; justify-content: center; text-align: center; box-sizing: border-box; }
+        }
         .voice-band { background:#fff; padding:2.4rem 1.5rem 2.8rem; }
         .voice-wrap { max-width:1032px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:1.4rem; }
         .voice-eyebrow { grid-column:1/-1; text-align:center; font-size:0.88rem; font-weight:700; color:#1f9d93; letter-spacing:0.02em; margin-bottom:0.2rem; }
