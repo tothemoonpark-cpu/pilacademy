@@ -71,7 +71,7 @@
 
         .hero-video { margin-top: 2.2rem; border-radius: 14px; overflow: hidden; box-shadow: 0 14px 34px rgba(0,0,0,0.16); background:#000; line-height:0; }
         .hero-video video { width: 100%; height: auto; display: block; }
-        .hero-vcap { margin-top: 0.7rem; font-size:0.88rem; color: var(--sub); text-align: center; }
+        .hero-vcap { margin-top: 0.7rem; font-size:0.88rem; color: var(--sub); text-align: left; }
 
         .hero-shot { position: relative; margin-top: 2.2rem; border-radius: 14px; overflow: hidden; box-shadow: 0 14px 34px rgba(0,0,0,0.16); max-height: 420px; }
         .hero-shot img { width: 100%; height: 100%; max-height: 420px; object-fit: cover; object-position: center 42%; display: block; }
@@ -307,7 +307,7 @@
         }
     
         /* 261129 레이아웃 정돈: 큰 한 문장 + 사진·이력 / 접는 질문 / 구간 여백 통일 / 짙은 구간 */
-        .hero-grid { display:grid; grid-template-columns: minmax(0,1.7fr) minmax(0,1fr); gap:clamp(2rem,5vw,4.5rem); align-items:center; }
+        .hero-grid { display:grid; grid-template-columns: minmax(0,1.7fr) minmax(0,1fr); gap:clamp(2rem,5vw,4.5rem); align-items:start; }
         .hero-text { min-width:0; }
         .hero-card { background:#fff; border:1px solid #d7eeeb; border-radius:18px; overflow:hidden; box-shadow:0 14px 34px rgba(0,0,0,0.10); }
         .hero-card img { width:100%; height:auto; max-height:380px; object-fit:cover; object-position:center 18%; display:block; }
@@ -342,7 +342,7 @@
             .sec-head h2 { font-size:1.4rem; }
             section.block { padding:2.8rem 0; }
         }
-    .hero-gov { display:block; position:relative; margin:1.2rem 0 0; max-width:640px; overflow:hidden; border-radius:18px; background:#fff; border:3px solid #1f9e8a; box-shadow:0 10px 28px rgba(0,0,0,.16); text-decoration:none; color:#16181d; }
+    .hero-gov { display:block; position:relative; margin:1.2rem 0 0; max-width:none; overflow:hidden; border-radius:18px; background:#fff; border:3px solid #1f9e8a; box-shadow:0 10px 28px rgba(0,0,0,.16); text-decoration:none; color:#16181d; }
 .hero-gov img { display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; }
 .hero-gov-badge { position:absolute; top:12px; left:12px; background:#d62f2f; color:#fff; font-weight:800; font-size:.95rem; padding:.35rem .85rem; border-radius:999px; box-shadow:0 2px 8px rgba(0,0,0,.3); }
 .hero-gov-t { display:block; padding:1rem 1.2rem 1.15rem; text-align:left; font-size:.95rem; line-height:1.55; color:#555; }

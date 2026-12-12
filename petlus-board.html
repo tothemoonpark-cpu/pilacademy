@@ -71,7 +71,7 @@
 
         .hero-video { margin-top: 2.2rem; border-radius: 14px; overflow: hidden; box-shadow: 0 14px 34px rgba(0,0,0,0.16); background:#000; line-height:0; }
         .hero-video video { width: 100%; height: auto; display: block; }
-        .hero-vcap { margin-top: 0.7rem; font-size:0.88rem; color: var(--sub); text-align: center; }
+        .hero-vcap { margin-top: 0.7rem; font-size:0.88rem; color: var(--sub); text-align: left; }
 
         .hero-shot { position: relative; margin-top: 2.2rem; border-radius: 14px; overflow: hidden; box-shadow: 0 14px 34px rgba(0,0,0,0.16); max-height: 420px; }
         .hero-shot img { width: 100%; height: 100%; max-height: 420px; object-fit: cover; object-position: center 42%; display: block; }
@@ -460,7 +460,9 @@
   @media (max-width:560px){.sh-compose,.sh-admin{padding:18px 14px}.sh-cmt.reply{margin-left:12px}}
 
   /* 게시판 (2026-09-27) */
-  .sh-howto-v{max-width:300px;margin-left:auto;margin-right:auto;border-radius:18px}
+  .sh-howto-v{max-width:300px;margin-left:0;margin-right:auto;border-radius:18px}
+  .lec-hero .wrap{max-width:768px}
+  .lec-hero .hero-vcap{text-align:left}
   @media(min-width:700px){.sh-bar .sh-seg{margin-left:auto}.sh-bar #shWrite{order:3}}
   .sh-hero-sm{padding-bottom:1.4rem}.sh-hero-sm h1{margin-bottom:.4rem}
   .sh-board-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
