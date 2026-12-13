@@ -348,11 +348,16 @@ AI가 대신하지 못하는 것은 경험에서 나온 판단, 맥락을 읽는
 - 최신 실적은 항상 author.html을 기준으로 삼을 것.
 
 <!-- [NOTES:AUTO] -->
-## 수의사의 반려동물 노트 — 글 한 편씩 (751편)
+## 수의사의 반려동물 노트 — 글 한 편씩 (756편)
+- [강아지] 재난 때를 대비해 강아지를 돌봐 줄 가까운 사람을 미리 정해 둬요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261214_1-1.html
+- [고양이] 비상 준비물에 보호자와 함께 찍은 고양이 사진을 넣어 둬요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261214_1-2.html
+- [펫로스] 아픈 아이의 아픔이 겉으로 잘 드러나지 않을 수 있어요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261214_1-3.html
+- [쉼터] 쉼터 페이지에서 바로 글쓰기로 갈 수 있어요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261214_1-4.html
 - [강아지] 트리 아래 선물 속 음식은 강아지 입이 닿지 않게 두어요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261213_1-1.html
 - [고양이] 고양이 집에서는 세제와 표백제를 닫힌 수납장에 두어요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261213_1-2.html
 - [펫로스] 슬픔을 말하기 어려울 때 도움을 청하는 길은 여러 가지예요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261213_1-3.html
 - [쉼터] 혼자 써 보는 한 편이 쉼터 페이지에 있어요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261213_1-4.html
+- [긴 글] 겨울 산책 뒤 강아지 피부가 푸석해 보일 때, 집에서 해 줄 수 있는 것은? 수의사가 알려 드립니다: https://tothemoonpark-cpu.github.io/pilacademy/notes/b261213_q.html
 - [강아지] 연말 음식은 강아지에게 나눠 주지 않아요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261212_1-1.html
 - [고양이] 고양이 집에서는 스노우볼을 닫힌 장식장에 두어요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261212_1-2.html
 - [펫로스] 아직 곁에 있어도 슬픔이 시작될 수 있어요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261212_1-3.html
