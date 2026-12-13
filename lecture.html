@@ -135,6 +135,18 @@
         .topic-card .note { margin-top: 0.8rem; font-size:0.8rem; color: var(--sub); border-top: 1px dashed var(--line); padding-top: 0.7rem; }
 
         /* 실적 */
+        .topic-spec { margin-top: 0.85rem; border-top: 1px solid var(--line); padding-top: 0.75rem; display: grid; gap: 0.4rem; }
+        .topic-spec > div { display: grid; grid-template-columns: 5.2rem 1fr; gap: 0.6rem; align-items: baseline; }
+        .topic-spec dt { font-size: 0.8rem; font-weight: 700; color: var(--mint-dark); }
+        .topic-spec dd { font-size: 0.88rem; color: var(--ink); line-height: 1.5; margin: 0; }
+        .topic-card { display: flex; flex-direction: column; }
+        .topic-card .note { margin-top: auto; }
+        .topic-card .topic-spec { margin-bottom: 0.8rem; }
+        .proof-filter { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.1rem; }
+        .proof-filter button { font: inherit; font-size: 0.88rem; font-weight: 600; color: var(--sub); background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 0.42rem 0.95rem; cursor: pointer; }
+        .proof-filter button.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+        .proof-filter button:focus-visible { outline: 2px solid var(--mint); outline-offset: 2px; }
+        .proof-card[hidden] { display: none; }
         .proof-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
         .proof-card { background:#fff; border:1px solid var(--line); border-radius: 14px; padding: 1.3rem 1.4rem; }
         .proof-card .lab { font-size: 0.8rem; font-weight: 700; color: var(--mint-dark); background: var(--mint-soft); display:inline-block; padding: 0.2rem 0.58rem; border-radius: 14px; margin-bottom: 0.6rem; }
@@ -1423,6 +1435,7 @@
                             <li>읽고 쓰고 말하는 힘이 만드는 업무 경쟁력</li>
                             <li>퍼스널 브랜딩 — 조직 안에서 전문성이 드러나는 사람</li>
                         </ul>
+                        <dl class="topic-spec"><div><dt>대상</dt><dd>기업 임직원 · 공공기관</dd></div><div><dt>시간·형식</dt><dd>90분~2시간 특강 · 온라인 줌 가능</dd></div></dl>
                         <p class="note">부산시청 공무원 200여 명 저자 특강 · KB국민은행 「KB Dream Wave 2030」 인재양성 프로그램 온라인 특강(90분) · 한국시니어TV 〈S클래스〉 「직장인이 아니라 직업인으로」 2부작 방송(1부 2026.8.31 방영 · 2부 9.7 방영)</p>
                     </div>
 
@@ -1436,6 +1449,7 @@
                             <li>수의사 직업 특강 / 작가 직업 특강</li>
                             <li>동기 부여 특강 · 북콘서트</li>
                         </ul>
+                        <dl class="topic-spec"><div><dt>대상</dt><dd>초·중·고 학생 · 학급 단위부터 550명 규모까지</dd></div><div><dt>시간·형식</dt><dd>45~100분 · 2회 연속 가능 · 강연형·토크 콘서트형</dd></div></dl>
                         <p class="note">2·3학년 550명 · 전교생 414명 · 전교생 306명 등 대규모 진행 다수 · 초등학교 1학년부터 성인까지</p>
                     </div>
 
@@ -1448,6 +1462,7 @@
                             <li>부모가 먼저 자라야 자녀가 자란다</li>
                             <li>아이의 문해력, 무엇부터 시작할까</li>
                         </ul>
+                        <dl class="topic-spec"><div><dt>대상</dt><dd>교사 · 학부모</dd></div><div><dt>시간·형식</dt><dd>2시간 연수 · 원격 연수 가능</dd></div></dl>
                         <p class="note">부산시교육청영재교육진흥원 교원 직무연수 · 자녀교육 채널 〈0교시 부모영역〉 출연</p>
                     </div>
 
@@ -1461,6 +1476,7 @@
                             <li>펫로스 치유 글쓰기(펫러스) — 마음을 회복하는 4주</li>
                             <li>독서와 글쓰기로 브랜딩하기</li>
                         </ul>
+                        <dl class="topic-spec"><div><dt>대상</dt><dd>도서관 · 평생교육 성인 수강생</dd></div><div><dt>시간·형식</dt><dd>1회 특강 또는 4~6회 연속 과정</dd></div></dl>
                         <p class="note">김해율하도서관 4주 완주 · 혁신어울림 작은도서관 여름·하반기 연속 섭외 · 부산진구 기적의 도서관</p>
                     </div>
 
@@ -1473,6 +1489,7 @@
                             <li>펫로스 — 잘 떠나보내고, 다시 사랑하기</li>
                             <li>수의사의 퍼스널 브랜딩 (수의사 대상)</li>
                         </ul>
+                        <dl class="topic-spec"><div><dt>대상</dt><dd>수의과대학 학생 · 성인 · 가족 단위</dd></div><div><dt>시간·형식</dt><dd>단발 특강 60~120분 · 연속 과정 4~6주</dd></div></dl>
                         <p class="note">ONN TV 〈신비한 동물 사전〉 고정 출연 · 전북대 수의과대학 강연 · 데일리벳 칼럼 연재</p>
                     </div>
 
@@ -1485,6 +1502,7 @@
                             <li>『당신의 원고는 왜 계약되지 않는가』 — 책쓰기 8할은 기획</li>
                             <li>『방구석에서 혼자 읽는 직업 토크쇼』 — 청소년 진로</li>
                         </ul>
+                        <dl class="topic-spec"><div><dt>대상</dt><dd>성인 일반 · 기관</dd></div><div><dt>시간·형식</dt><dd>강연형 · 북콘서트형</dd></div></dl>
                         <p class="note">교보문고·예스24 자기계발 온라인 일간 베스트셀러 1위 저자 · 매년 신간 출간</p>
                     </div>
                 </div>
@@ -1499,63 +1517,70 @@
                     <h2>대표 실적</h2>
                     <p><span data-stat="asOf">2026.8</span> 기준입니다. 전체 이력은 <a href="author.html" style="color:var(--mint-dark);font-weight:600;">대표소개</a>에서 확인하실 수 있습니다.</p>
                 </div>
+                <div class="proof-filter" role="group" aria-label="실적 분류">
+                    <button type="button" class="on" data-f="all">전체</button>
+                    <button type="button" data-f="edu">교육·연수·도서관</button>
+                    <button type="button" data-f="org">기업·기관</button>
+                    <button type="button" data-f="media">방송·언론</button>
+                    <button type="button" data-f="write">집필·인정</button>
+                </div>
                 <div class="proof-grid">
-                    <div class="proof-card">
+                    <div class="proof-card" data-cat="edu">
                         <span class="lab">교원 연수 · 진로독서</span>
                         <div class="ttl">태인고등학교 교사 대상 진로독서 연수</div>
                         <div class="dsc">2026.10.28 · 2시간 · <b>교장·교감 선생님도 참석한 자리에서 진로독서를 주제로 강연</b></div>
                     </div>
-                    <div class="proof-card">
+                    <div class="proof-card" data-cat="edu">
                         <span class="lab">교원 연수</span>
                         <div class="ttl">부산시교육청영재교육진흥원 교원 직무연수</div>
                         <div class="dsc">「AI 시대, 우리 아이에게 정말 필요한 것」 · 초중등 영재교육 담당교원 대상 원격연수 · <b>교육 당국이 교사를 가르치는 자리에 섭외</b></div>
                     </div>
-                    <div class="proof-card">
+                    <div class="proof-card" data-cat="org">
                         <span class="lab">대규모 강연</span>
                         <div class="ttl">부산시청 공무원 200여 명 저자 특강</div>
                         <div class="dsc">공직자 대상 2시간 특강 · 부산영상예술고 전교생 414명, 학산여중 전교생 306명, 유락여중 2·3학년 550명(학년별 진행) 등 대규모 진행 다수</div>
                     </div>
-                    <div class="proof-card">
+                    <div class="proof-card" data-cat="edu">
                         <span class="lab">연속 강좌</span>
                         <div class="ttl">4~6회 연속 프로그램 운영</div>
                         <div class="dsc">김해율하도서관 펫로스 치유 글쓰기 4주 완주 · 혁신어울림 작은도서관 여름 4회 + 하반기 6회 · 부산진구 기적의 도서관 4주 — <b>단발 특강뿐 아니라 연속 커리큘럼 설계·운영</b> 경험</div>
                     </div>
-                    <div class="proof-card">
+                    <div class="proof-card" data-cat="write">
                         <span class="lab">공적 인정</span>
                         <div class="ttl">예술활동증명 · 국립대 평생교육원 강좌 선정</div>
                         <div class="dsc"><b>예술활동증명</b>(2025.11, 한국예술인복지재단) — 글 쓰는 사람으로서의 활동을 국가 재단이 확인했습니다 · <b>부경대학교 미래교육원</b>·<b>부산대학교 미래시민교육원</b>(부산·양산) 2026학년도 1학기 <b>신규 강좌로 선정</b> — 국립대 두 곳이 심사에서 통과시켰습니다</div>
                     </div>
-                    <div class="proof-card">
+                    <div class="proof-card" data-cat="org">
                         <span class="lab">대기업 협업</span>
                         <div class="ttl">두산 두피디아 동물 백과사전 집필</div>
                         <div class="dsc">두산 계열 온라인 백과사전 <b>두피디아</b>와 계약 체결 후 <b>동물 백과사전 항목</b>을 집필하고 있습니다(2026.1~). 2026년 8월 20일 개편 오픈한 <b>네이버 지식백과 「N지식백과 x 두피디아」</b>로 서비스되고 있습니다. 동물병원에서 쌓인 지식을 검증된 항목으로 정리하는 작업입니다</div>
                     </div>
-                    <div class="proof-card">
+                    <div class="proof-card" data-cat="media">
                         <span class="lab">언론</span>
                         <div class="ttl">부산일보·국제신문·동아일보 등 <span data-stat="pressLecture">23</span>개 매체 보도</div>
                         <div class="dsc">부산시청소년자립지원관 자립준비청소년 진로 특강이 언론 <span data-stat="pressLecture">23</span>곳에 보도 · 경향신문·피플워치 인물 인터뷰 · <a href="https://www.lecturernews.com/news/articleView.html?idxno=213970" target="_blank" rel="noopener">한국강사신문 펫로스 활동 소개 기사</a>(2026.11.17)</div>
                     </div>
-                    <div class="proof-card">
+                    <div class="proof-card" data-cat="edu">
                         <span class="lab">도서관 강사 선발</span>
                         <div class="ttl">김해율하도서관 2027년 율하아카데미 교육강사 최종 합격</div>
                         <div class="dsc">성인·인문 분야(화요일 19:00~20:40 비대면 강좌) 최종 합격자로 공고(2026.11.18 · 김해시 공고 제2026-5071호) — <a href="https://www.lecturernews.com/news/articleView.html?idxno=214394" target="_blank" rel="noopener">한국강사신문 보도</a>(2026.11.24) · <a href="https://www.gimhae.go.kr/03360/00023/00031.web?amode=view&amp;not_ancmt_mgt_no=111361&amp;section=05" target="_blank" rel="noopener">공고 보기</a></div>
                     </div>
-                    <div class="proof-card">
+                    <div class="proof-card" data-cat="org">
                         <span class="lab">연사 등록</span>
                         <div class="ttl">매일경제교육센터 〈MK Speaker〉 연사 등록</div>
                         <div class="dsc">매경미디어그룹이 운영하는 기업·기관 강연 연사 풀에 등록(2026.9 · 인문/교양 · 특화 분야) — <a href="http://www.mkspeaker.co.kr/speaker_view.php?no=424" target="_blank" rel="noopener">연사 페이지 보기</a></div>
                     </div>
-                    <div class="proof-card">
+                    <div class="proof-card" data-cat="media">
                         <span class="lab">강사 업계</span>
                         <div class="ttl">한국강사신문 「오늘의 인물」 선정</div>
                         <div class="dsc">강사 전문지 한국강사신문 브랜딩연구소가 2026년 8월 「오늘의 인물」로 선정 · 「강연 90초」 코너 소개 — <b>강사 업계가 먼저 알아본 강사</b></div>
                     </div>
-                    <div class="proof-card">
+                    <div class="proof-card" data-cat="media">
                         <span class="lab">방송</span>
                         <div class="ttl">한국시니어TV·ONN TV·온토리TV·0교시 부모영역 출연</div>
                         <div class="dsc">유튜브 채널 <b>〈시선을,담다〉</b>(「누구나 저마다의 영화 속 주인공으로 살아간다 EP01」 · 2026.11.28 공개 · <a href="https://www.youtube.com/watch?v=DZx1yekBATk" target="_blank" rel="noopener">영상 보기</a>) · 유튜브 채널 <b>〈이서윤의 초등생활처방전〉</b>(「아이 진로, 직업 이름만 보고 정하면 후회합니다」 · 2026.10.22 공개 · <a href="https://www.youtube.com/watch?v=J9PrLKic3Jo" target="_blank" rel="noopener">영상 보기</a>) · 자기계발 채널 <b>〈리치파카〉</b>(「10년차 수의사 원장이 병원 접고 작가에 도전하게 된 이유」 · 2026.9.29 공개 · <a href="https://www.youtube.com/watch?v=L7CvYSmKldI" target="_blank" rel="noopener">영상 보기</a>) · 브랜드 인터뷰 채널 <b>〈더 마인드노트〉</b>(「낮에는 작가, 밤에는 수의사입니다」 · 2026.9.11 공개 · <a href="https://www.youtube.com/watch?v=YM9RmUTd-TI" target="_blank" rel="noopener">영상 보기</a>) · 한국시니어TV 〈생각을 바꾸는 시간, S클래스〉 2부작 · 기업기관 교육플랫폼 온담커뮤니케이션 <b>온토리TV</b> 「반려동물 떠나보낸 뒤 자책하는 분들께, 수의사가 건넨 한마디」(2026.9.15 공개 · <a href="https://www.youtube.com/watch?v=7NgkYHHt47c" target="_blank" rel="noopener">영상 보기</a>) · ONN TV 〈신비한 동물 사전〉 <b>고정 출연</b>(1회 8.30 방영 · 2회 9.27 방영 · <b>3회 10.11 방영</b> · 「반려동물 보호자라면 반드시 알아야 할 기본 상식」 <a href="https://www.youtube.com/watch?v=2MSBczqKVyI" target="_blank" rel="noopener">1회 영상</a> · <a href="https://www.youtube.com/watch?v=TAK5na5zrUI" target="_blank" rel="noopener">2회 영상</a> · 「노령 반려동물과 함께」 <a href="https://www.youtube.com/watch?v=1vVLYerjO34" target="_blank" rel="noopener">3회 영상</a>) · 자녀교육 채널 〈0교시 부모영역〉 · 〈유정임 채널_리스펙에듀〉 「거침없이 부모킥」 2편(2026.9.21 공개 · <a href="https://www.youtube.com/watch?v=nHXaBHUquY8" target="_blank" rel="noopener">1편 영상</a> · <b>2026.9.28 공개</b> · <a href="https://www.youtube.com/watch?v=2mIioRzaJRo" target="_blank" rel="noopener">2편 영상</a>) · 같은 채널 대담 콘텐츠 「유PD의 오답노트」(「수의사가 되면 행복할 줄 알았습니다.」 · <b>2026.10.13 공개</b> · <a href="https://www.youtube.com/watch?v=WGtdzoWHQ1o" target="_blank" rel="noopener">영상 보기</a>) · <b>호오컨설팅</b> 유튜브 채널 <b>〈호오인사이트〉</b>(「펫로스 증후군, 어디까지가 자연스러운 반응일까? 수의사가 전하는 펫로스 슬픔 치유법」 · 2026.11.14 공개 · <a href="https://www.youtube.com/watch?v=GSN33Bh3QgQ" target="_blank" rel="noopener">영상 보기</a>)</div>
                     </div>
-                    <div class="proof-card">
+                    <div class="proof-card" data-cat="write">
                         <span class="lab">집필</span>
                         <div class="ttl">저서 <span data-stat="books">5</span>권 · <span data-stat="columnOutlets">26</span>곳 매체 칼럼 연재</div>
                         <div class="dsc">교보문고·예스24 자기계발 온라인 일간 1위 · 진로·커리어·독서·문해력 주제로 매체별 시리즈 연재 중 · 여섯 번째 책은 원고도 출간기획서도 없이 출판사 제안으로 계약(『직업의 해상도』 2027년 1월 1일 출간 예정)</div>
@@ -2019,6 +2044,18 @@ document.addEventListener('DOMContentLoaded',function(){
   });
 });
 /* [/SEARCH:AUTO] */
+</script>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var bar=document.querySelector('.proof-filter'); if(!bar) return;
+  var cards=document.querySelectorAll('.proof-grid .proof-card');
+  bar.addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b) return;
+    bar.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b);});
+    var f=b.getAttribute('data-f');
+    cards.forEach(function(c){ c.hidden = !(f==='all'||c.getAttribute('data-cat')===f); });
+  });
+});
 </script>
 </body>
 </html>
