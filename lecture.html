@@ -703,6 +703,15 @@
     border:1px solid #d7eeeb;padding:0.2rem 0.62rem;border-radius:14px;margin-bottom:0.7rem;}
   .fp-card b{font-size:1.25rem;font-weight:700;color:#16181d;letter-spacing:-0.02em;margin-bottom:0.45rem;}
   .fp-desc{font-size:0.98rem;color:#5b6066;line-height:1.7;flex:1;}
+
+  .fp-item{display:flex;flex-direction:column;gap:.5rem;}
+  .fp-item .fp-card{flex:1;}
+  .fp-acts{display:flex;gap:.5rem;}
+  .fp-acts a{flex:1;text-align:center;font-size:.85rem;font-weight:700;padding:.55rem .4rem;min-height:44px;display:flex;align-items:center;justify-content:center;border-radius:10px;border:1px solid #2bb7ac;color:#1f9d93;background:#fff;}
+  .fp-acts a.fp-ask{background:#2bb7ac;color:#fff;}
+  .rv-tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin:0 0 1.1rem;}
+  .rv-tabs button{min-height:44px;padding:.5rem 1.1rem;border-radius:999px;border:1px solid #2bb7ac;background:#fff;color:#1f9d93;font-weight:700;font-size:.9rem;cursor:pointer;}
+  .rv-tabs button[aria-pressed="true"]{background:#2bb7ac;color:#fff;}
   .fp-go{margin-top:0.9rem;font-size:0.88rem;font-weight:700;color:#1f9d93;}
 </style>
   <link rel="stylesheet" href="pil.css">
@@ -981,36 +990,36 @@
                     <p>대상과 주제에 따라 안내가 나뉘어 있습니다. 해당하는 곳부터 보세요.</p>
                 </div>
                 <div class="fp-grid">
-                    <a class="fp-card" href="career.html">
+                    <div class="fp-item"><a class="fp-card" href="career.html">
                         <span class="fp-tag">학교</span>
                         <b>진로·직업 특강</b>
                         <span class="fp-desc">초·중·고 진로 특강. 전국 <span data-stat="schools">44</span>개교에서 진행했습니다.</span>
                         <span class="fp-go">보러 가기 →</span>
-                    </a>
-                    <a class="fp-card" href="career-reading.html">
+                    </a><div class="fp-acts"><a href="park-geunpil-lecture-brief.pdf" download="박근필_강연소개서.pdf">강연 소개서</a><a class="fp-ask" href="contact.html?service=%EA%B0%95%EC%97%B0%20%EC%84%AD%EC%99%B8%28%ED%95%99%EA%B5%90%C2%B7%EC%B2%AD%EC%86%8C%EB%85%84%29#consultForm">이 주제로 문의 →</a></div></div>
+                    <div class="fp-item"><a class="fp-card" href="career-reading.html">
                         <span class="fp-tag">학교</span>
                         <b>진로독서</b>
                         <span class="fp-desc">진로와 독서를 한 수업에서. 2027년 독서교육 집중학년 대응.</span>
                         <span class="fp-go">보러 가기 →</span>
-                    </a>
-                    <a class="fp-card" href="petloss.html">
+                    </a><div class="fp-acts"><a href="park-geunpil-lecture-brief.pdf" download="박근필_강연소개서.pdf">강연 소개서</a><a class="fp-ask" href="contact.html?service=%EC%A7%84%EB%A1%9C%EB%8F%85%EC%84%9C#consultForm">이 주제로 문의 →</a></div></div>
+                    <div class="fp-item"><a class="fp-card" href="petloss.html">
                         <span class="fp-tag">도서관·기관</span>
                         <b>펫로스 치유 글쓰기</b>
                         <span class="fp-desc">반려동물과의 이별을 쓰는 4주 과정. 성인 대상. 끝난 뒤에는 펫러스 쉼터에서 이어 씁니다.</span>
                         <span class="fp-go">보러 가기 →</span>
-                    </a>
-                    <a class="fp-card" href="petcare.html">
+                    </a><div class="fp-acts"><a href="park-geunpil-lecture-brief.pdf" download="박근필_강연소개서.pdf">강연 소개서</a><a class="fp-ask" href="contact.html?service=%EA%B0%95%EC%97%B0%20%EC%84%AD%EC%99%B8%28%ED%8E%AB%EB%A1%9C%EC%8A%A4%29#consultForm">이 주제로 문의 →</a></div></div>
+                    <div class="fp-item"><a class="fp-card" href="petcare.html">
                         <span class="fp-tag">보호자·가족</span>
                         <b>반려동물 강연</b>
                         <span class="fp-desc">함께 사는 동안을 다룹니다. 어린이·가족·보호자 대상.</span>
                         <span class="fp-go">보러 가기 →</span>
-                    </a>
-                    <a class="fp-card" href="reading.html">
+                    </a><div class="fp-acts"><a href="park-geunpil-lecture-brief.pdf" download="박근필_강연소개서.pdf">강연 소개서</a><a class="fp-ask" href="contact.html?service=%EA%B0%95%EC%97%B0%20%EC%84%AD%EC%99%B8%28%EB%B0%98%EB%A0%A4%EB%8F%99%EB%AC%BC%29#consultForm">이 주제로 문의 →</a></div></div>
+                    <div class="fp-item"><a class="fp-card" href="reading.html">
                         <span class="fp-tag">도서관·학교</span>
                         <b>독서·문해력·글쓰기</b>
                         <span class="fp-desc">4~6회 연속 과정으로 자주 진행합니다.</span>
                         <span class="fp-go">보러 가기 →</span>
-                    </a>
+                    </a><div class="fp-acts"><a href="park-geunpil-lecture-brief.pdf" download="박근필_강연소개서.pdf">강연 소개서</a><a class="fp-ask" href="contact.html?service=%EA%B0%95%EC%97%B0%20%EC%84%AD%EC%99%B8%28%EB%8F%84%EC%84%9C%EA%B4%80%C2%B7%ED%8F%89%EC%83%9D%EA%B5%90%EC%9C%A1%29#consultForm">이 주제로 문의 →</a></div></div>
                 </div>
                 <p class="note">※ 기업·기관 커리어 강연, 교원 직무연수, 북토크는 아래에서 이어집니다.</p>
             </div>
@@ -1138,7 +1147,8 @@
                     <p>강연이 끝난 뒤 담당 선생님·사서·담당자께서 직접 보내 주신 메시지입니다.</p>
                 </div>
 
-                <div class="host-grid">
+                <div class="rv-tabs" id="rvTabs" role="group" aria-label="후기 대상 선택"></div>
+                <div class="host-grid" id="rvGrid">
                     <blockquote class="host-card">
                         <p>“저도 섭외 하게 되어 아주 감사합니다.<br><b>다음에도 모셔보도록 하겠습니다!</b>”</p>
                         <cite>부산시교육청영재교육진흥원 · 담당 연구사</cite>
@@ -1955,6 +1965,16 @@ document.addEventListener('DOMContentLoaded',function(){
     cards.forEach(function(c){ c.hidden = !(f==='all'||c.getAttribute('data-cat')===f); });
   });
 });
+</script>
+<script>
+(function(){var g=document.getElementById('rvGrid'),t=document.getElementById('rvTabs');if(!g||!t)return;
+var cards=[].slice.call(g.querySelectorAll('.host-card'));
+function kind(x){var c=(x.querySelector('cite')||{}).textContent||'';if(/도서관|사서/.test(c))return '도서관';if(/학교|교육청|교육지원|교육센터|진흥원|중학|고등|초등|학부모/.test(c))return '학교·교육청';return '기관·기업';}
+cards.forEach(function(x){x.setAttribute('data-aud',kind(x));});
+var names=['전체'];cards.forEach(function(x){var k=x.getAttribute('data-aud');if(names.indexOf(k)<0)names.push(k);});
+names.forEach(function(n,i){var b=document.createElement('button');b.type='button';b.textContent=n;b.setAttribute('aria-pressed',i==0?'true':'false');
+b.onclick=function(){[].forEach.call(t.children,function(c){c.setAttribute('aria-pressed',c===b?'true':'false');});
+cards.forEach(function(x){x.style.display=(n==='전체'||x.getAttribute('data-aud')===n)?'':'none';});};t.appendChild(b);});})();
 </script>
 <script>
 /* [SEARCH:AUTO] 사이트 내 검색 */
