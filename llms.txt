@@ -350,7 +350,11 @@ AI가 대신하지 못하는 것은 경험에서 나온 판단, 맥락을 읽는
 - 최신 실적은 항상 author.html을 기준으로 삼을 것.
 
 <!-- [NOTES:AUTO] -->
-## 수의사의 반려동물 노트 — 글 한 편씩 (764편)
+## 수의사의 반려동물 노트 — 글 한 편씩 (768편)
+- [강아지] 강아지가 하루이틀 넘게 절뚝거리면 기다리지 말고 진료를 받아요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261217_1-1.html
+- [고양이] 고양이가 기운이 없고 밥을 덜 먹는 모습이 이어지면 진료를 받아요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261217_1-2.html
+- [펫로스] 떠난 아이를 기억하는 방법에는 옳고 그른 것이 없어요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261217_1-3.html
+- [쉼터] 쉼터 페이지에는 함께 읽으면 좋은 글이 모여 있고 글마다 참고한 자료를 밝혀요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261217_1-4.html
 - [강아지] 강아지에게 뼈나 사슴뿔처럼 단단한 씹을 거리는 조심해서 줘요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261216_1-1.html
 - [고양이] 고양이가 헛구역질이나 구토를 되풀이하면 바로 진료를 받아요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261216_1-2.html
 - [펫로스] 떠나보낸 마음은 말이나 글, 그림으로 꺼내 놓아도 괜찮아요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261216_1-3.html
