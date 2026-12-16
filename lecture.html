@@ -1071,8 +1071,102 @@
             </div>
         </section>
 
+<style>
+#fit .fit-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+#fit .fit-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.5rem 1.4rem}
+#fit .fit-card.no{background:#fbfbfb}
+#fit .fit-card h3{font-size:1rem;font-weight:700;margin-bottom:.8rem;letter-spacing:-.01em}
+#fit .fit-card.yes h3{color:var(--mint-dark)}
+#fit .fit-card ul{list-style:none;padding:0;margin:0}
+#fit .fit-card li{font-size:.92rem;color:var(--ink);line-height:1.7;padding:.45rem 0 .45rem 1.3rem;position:relative}
+#fit .fit-card li+li{border-top:1px dashed var(--line)}
+#fit .fit-card li:before{content:"";position:absolute;left:0;top:1.02rem;width:7px;height:7px;border-radius:50%;background:var(--mint)}
+#fit .fit-card.no li:before{background:#c4c8cc}
+#fit .fit-note{margin-top:1rem;font-size:.88rem;color:var(--sub);line-height:1.7}
+#fit .ask-wrap{margin-top:2.4rem}
+#fit .ask-wrap h3,#fit .step-wrap h3{font-size:1.1rem;font-weight:700;margin:0 0 .5rem;letter-spacing:-.01em}
+#fit .ask-lead,#fit .step-lead{font-size:.92rem;color:var(--sub);line-height:1.7;margin-bottom:1rem}
+#fit .ask-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+#fit .ask-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.3rem 1.2rem}
+#fit .ask-card .who{display:inline-block;font-size:.78rem;font-weight:700;color:var(--mint-dark);background:var(--mint-soft);padding:.2rem .7rem;border-radius:999px;margin-bottom:.6rem}
+#fit .ask-card p{font-size:.95rem;line-height:1.65;color:var(--ink);font-weight:600;letter-spacing:-.01em}
+#fit .step-wrap{margin-top:2.4rem}
+#fit .step-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);gap:.8rem;counter-reset:st}
+#fit .step-list li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1rem;counter-increment:st}
+#fit .step-list li:before{content:counter(st);display:inline-flex;width:26px;height:26px;border-radius:50%;background:var(--mint-soft);color:var(--mint-dark);font-weight:700;font-size:.85rem;align-items:center;justify-content:center;margin-bottom:.5rem}
+#fit .step-list b{display:block;font-size:.92rem;margin-bottom:.3rem}
+#fit .step-list span{font-size:.84rem;color:var(--sub);line-height:1.6}
+#fit .q-ex{margin-top:1.2rem;background:var(--mint-soft);border-radius:14px;padding:1.2rem 1.4rem}
+#fit .q-ex b{font-size:.9rem;color:var(--mint-dark)}
+#fit .q-ex ul{margin:.5rem 0 0;padding-left:1.1rem}
+#fit .q-ex li{font-size:.92rem;line-height:1.8}
+#fit .q-ex a{color:var(--mint-dark);font-weight:700;text-decoration:underline}
+@media(max-width:900px){#fit .step-list{grid-template-columns:repeat(2,1fr)}#fit .ask-grid{grid-template-columns:1fr}}
+@media(max-width:720px){#fit .fit-grid{grid-template-columns:1fr}#fit .step-list{grid-template-columns:1fr}}
+</style>
+        <!-- [2026-12-16] 커넥티파이 분석 접목: ①이런 분께 맞습니다/맞지 않습니다 ③대상은 달라도 하나의 질문 ④진행 5단계+사전 질문 예시 -->
+        <section data-toc="맞는 강연" class="block" id="fit">
+            <div class="wrap">
+                <div class="sec-head">
+                    <p class="pil-eyebrow">FIT</p>
+                    <h2>이런 강연이 맞습니다</h2>
+                    <p>맞는 자리와 맞지 않는 자리를 먼저 적어 둡니다. 검토하시는 시간을 줄이기 위해서입니다.</p>
+                </div>
+                <div class="fit-grid">
+                    <div class="fit-card yes">
+                        <h3>이런 곳에 맞습니다</h3>
+                        <ul>
+                            <li>학생이 읽기·쓰기·진로를 <b>자기 이야기</b>로 연결해 보게 하고 싶은 학교</li>
+                            <li>보고서·회의·소통 문제를 <b>읽고 쓰고 말하는 훈련</b>으로 풀고 싶은 기업·기관</li>
+                            <li>펫로스를 겪은 시민이 <b>글로 마음을 정리하는 자리</b>를 열고 싶은 도서관</li>
+                            <li>90분 특강 한 번도, 4주·6주 과정도 목적에 맞게 고르고 싶은 곳</li>
+                        </ul>
+                    </div>
+                    <div class="fit-card no">
+                        <h3>이런 경우에는 맞지 않을 수 있습니다</h3>
+                        <ul>
+                            <li>진단·치료·심리상담 자체가 목적인 프로그램 — 글쓰기는 상담을 대신하지 않으며, 상담이 필요한 분은 상담 기관과 함께 이어 가시길 권합니다</li>
+                            <li>청중이 듣기만 하고 질문도 글쓰기도 없는 일방향 강연</li>
+                            <li>읽기·쓰기·진로·직업·펫로스와 거리가 먼 전문 분야 교육</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="ask-wrap">
+                    <h3>대상은 달라도, 강연이 다루는 질문은 이어집니다</h3>
+                    <p class="ask-lead">학생·학부모·기관 어느 쪽이든, 아래 한 가지 질문을 각자의 자리에 맞게 풀어 드립니다.</p>
+                    <div class="ask-grid">
+                        <div class="ask-card"><span class="who">학생</span><p>나는 무엇을 좋아하고, 그것을 어떤 일로 이어 갈 수 있을까</p></div>
+                        <div class="ask-card"><span class="who">학부모</span><p>아이에게 어떤 길을 어떻게 말해 주어야 할까</p></div>
+                        <div class="ask-card"><span class="who">기관·기업</span><p>AI가 실무를 가져가는 자리에서 사람에게 남는 힘은 무엇일까</p></div>
+                    </div>
+                </div>
+
+                <div class="step-wrap">
+                    <h3>강연은 이렇게 준비됩니다</h3>
+                    <p class="step-lead">날짜가 잡히기 전에도, 잡힌 뒤에도 같은 순서입니다.</p>
+                    <ol class="step-list">
+                        <li><b>문의</b><span>아래 구글폼이나 메일로 대상·인원·희망 시간을 알려 주십시오.</span></li>
+                        <li><b>대상·시간 맞추기</b><span>듣는 분과 바라는 변화를 확인하고, 시간과 장소를 정합니다.</span></li>
+                        <li><b>구성 정하기</b><span>대상에 맞춰 단발 특강 또는 연속 과정의 형식을 고릅니다.</span></li>
+                        <li><b>강연 당일</b><span>청중과 주고받는 강연으로 진행합니다.</span></li>
+                        <li><b>후기 받기</b><span>짧은 후기 세 칸으로 마무리하고, 다음 강연의 근거로 남깁니다.</span></li>
+                    </ol>
+                    <div class="q-ex">
+                        <b>미리 받는 질문 예시</b>
+                        <ul>
+                            <li>누가 듣고, 듣고 나서 무엇이 달라지면 좋은가요?</li>
+                            <li>시작·끝 시각과 질의응답 시간, 장소(강당·교실·강의실·온라인)는 어떻게 되나요?</li>
+                            <li>장비(노트북 연결·빔프로젝터·마이크)는 누가 준비하나요?</li>
+                        </ul>
+                        <p style="margin-top:.7rem;font-size:.88rem;"><a href="lecture-prep-sheet.html">강연이 잡힌 뒤 담당자가 챙길 것 — 한 장 점검표 보기 →</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- 다시 부르는 강연 -->
-        <section class="block">
+        <section class="block alt">
             <div class="wrap">
                 <div class="sec-head">
                     <p class="pil-eyebrow">TRACK RECORD</p>
@@ -1139,7 +1233,7 @@
         </section>
 
         <!-- 섭외 담당자 후기 -->
-        <section data-toc="후기" class="block alt">
+        <section data-toc="후기" class="block">
             <div class="wrap">
                 <div class="sec-head">
                     <p class="pil-eyebrow">CLIENTS</p>
@@ -1186,7 +1280,7 @@
         </section>
 
         <!-- 수강생 후기 -->
-        <section class="block">
+        <section class="block alt">
             <div class="wrap">
                 <div class="sec-head">
                     <p class="pil-eyebrow">REVIEWS</p>
@@ -1220,7 +1314,7 @@
         </section>
 
         <!-- 청중 후기 (2026-10-30 추가: 구글폼 응답 53명) -->
-        <section class="block alt">
+        <section class="block">
             <div class="wrap">
                 <div class="sec-head">
                     <p class="pil-eyebrow">AUDIENCE</p>
@@ -1256,7 +1350,7 @@
         </section>
 
         <!-- 미니 강의 후기 (2026-11-10 추가: 펫로스 치유 글쓰기 미니 강의 11월 9일, 큐리어스 후기 + 구글폼) -->
-        <section class="block">
+        <section class="block alt">
             <div class="wrap">
                 <div class="sec-head">
                     <p class="pil-eyebrow">MINI CLASS</p>
@@ -1278,7 +1372,7 @@
 
 
         <!-- 기업·기관에 드리는 것 — 상세는 corporate.html -->
-        <section data-toc="기업·기관" class="block alt" id="corporate">
+        <section data-toc="기업·기관" class="block" id="corporate">
             <div class="wrap">
                 <div class="sec-head">
                     <p class="pil-eyebrow">FOR ORGANIZATIONS</p>
@@ -1327,7 +1421,7 @@
         </section>
 
         <!-- 펫로스 -->
-        <section data-toc="펫로스" class="block" id="petloss">
+        <section data-toc="펫로스" class="block alt" id="petloss">
             <div class="wrap">
                 <div class="sec-head">
                     <p class="pil-eyebrow">PET LOSS</p>
@@ -1426,7 +1520,7 @@
         </section>
 
         <!-- 강연 주제 -->
-        <section data-toc="강연 주제" class="block alt" id="topics">
+        <section data-toc="강연 주제" class="block" id="topics">
             <div class="wrap">
                 <div class="sec-head">
                     <p class="pil-eyebrow">TOPICS</p>
@@ -1520,7 +1614,7 @@
         </section>
 
         <!-- 대표 실적 -->
-        <section data-toc="대표 실적" class="block">
+        <section data-toc="대표 실적" class="block alt">
             <div class="wrap">
                 <div class="sec-head">
                     <p class="pil-eyebrow">TRACK RECORD</p>
@@ -1600,7 +1694,7 @@
         </section>
 
         <!-- 강연 현장 사진 (파일을 폴더에 넣으면 자동 표시) -->
-        <section class="block alt" id="photos">
+        <section class="block" id="photos">
             <div class="wrap">
                 <div class="sec-head">
                     <p class="pil-eyebrow">PHOTOS</p>
@@ -1622,7 +1716,7 @@
         </section>
 
         <!-- 영상 -->
-        <section data-toc="강연 영상" class="block">
+        <section data-toc="강연 영상" class="block alt">
             <div class="wrap">
                 <div class="sec-head">
                     <p class="pil-eyebrow">VIDEO</p>
@@ -1758,7 +1852,7 @@
         </section>
 
         <!-- 진행 안내 -->
-        <section class="block dark alt">
+        <section class="block dark">
             <div class="wrap">
                 <div class="sec-head">
                     <p class="pil-eyebrow">PROCESS</p>
@@ -1780,7 +1874,7 @@
 
 
         <!-- 자주 묻는 질문 -->
-        <section data-toc="자주 묻는 질문" class="block" id="faq">
+        <section data-toc="자주 묻는 질문" class="block alt" id="faq">
             <div class="wrap">
                 <div class="sec-head">
                     <p class="pil-eyebrow">FAQ</p>
@@ -1802,7 +1896,7 @@
         </section>
 
         <!-- CTA -->
-        <section data-toc="강연 문의" class="block alt">
+        <section data-toc="강연 문의" class="block">
             <div class="wrap">
                 <div class="cta-box">
                     <p class="pil-eyebrow">BOOKING</p>
