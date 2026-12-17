@@ -1336,6 +1336,49 @@
 </script>
 <!-- [/QUICKBAR:AUTO] -->
 <!-- [MOTION:AUTO] --><script>document.addEventListener('DOMContentLoaded',function(){var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;[].forEach.call(document.querySelectorAll('video[autoplay]'),function(v){if(v.dataset.pb)return;v.dataset.pb=1;if(rm){v.removeAttribute('autoplay');v.pause();}if(v.hasAttribute('controls'))return;var w=v.parentElement;if(getComputedStyle(w).position==='static')w.style.position='relative';var b=document.createElement('button');b.type='button';b.className='pil-vpause';b.textContent=rm?'▶ 재생':'❚❚ 멈추기';b.setAttribute('aria-label','배경 영상 '+(rm?'재생':'멈추기'));b.style.cssText='position:absolute;right:10px;bottom:10px;z-index:5;border:0;border-radius:999px;padding:6px 12px;font-size:12.5px;font-weight:700;background:rgba(0,0,0,.55);color:#fff;cursor:pointer';b.onclick=function(){if(v.paused){v.play();b.textContent='❚❚ 멈추기';b.setAttribute('aria-label','배경 영상 멈추기');}else{v.pause();b.textContent='▶ 재생';b.setAttribute('aria-label','배경 영상 재생');}};w.appendChild(b);});});</script>
+<!-- [무료 강연 알림 카드] 2026-12-17 — 2026-12-28 18:00(KST)까지 우측 하단 표시. 그 뒤 자동으로 사라진다. -->
+<style>
+.fl-card{position:fixed;right:20px;bottom:20px;z-index:890;width:320px;background:#16181d;color:#fff;border-radius:16px;box-shadow:0 12px 36px rgba(0,0,0,.28);padding:16px 16px 12px;display:none;font-family:inherit}
+.fl-card.show{display:block}
+.fl-lab{display:inline-block;font-size:.72rem;font-weight:700;color:#16181d;background:#2bb7ac;border-radius:999px;padding:.16rem .6rem;margin-bottom:.5rem}
+.fl-ttl{font-size:1.02rem;font-weight:800;line-height:1.4;margin:0 0 .35rem}
+.fl-sub{font-size:.82rem;line-height:1.55;color:#c9ced6;margin:0}
+.fl-sub b{color:#fff}
+.fl-btn{display:block;text-align:center;margin-top:12px;background:#2bb7ac;color:#16181d;font-weight:700;font-size:.9rem;border-radius:10px;padding:.6rem 0;text-decoration:none}
+.fl-btn2{display:block;text-align:center;margin-top:7px;color:#c9ced6;font-size:.8rem;text-decoration:underline}
+.fl-foot{display:flex;justify-content:space-between;align-items:center;margin-top:10px;padding-top:9px;border-top:1px solid rgba(255,255,255,.14);font-size:.78rem;color:#c9ced6}
+.fl-foot label{display:flex;align-items:center;gap:.4rem;cursor:pointer}
+.fl-foot button{background:none;border:0;color:#fff;font:inherit;font-size:.8rem;font-weight:600;cursor:pointer;padding:.2rem .3rem}
+@media (max-width:900px){.fl-card{left:12px;right:12px;bottom:84px;width:auto}.nb-card.show~.fl-card{bottom:84px}}
+</style>
+<aside class="fl-card" id="flCard" role="complementary" aria-label="무료 온라인 강연 안내">
+  <span class="fl-lab">무료 온라인 강연</span>
+  <p class="fl-ttl">퍼스널 브랜딩 × 책쓰기</p>
+  <p class="fl-sub"><b>12월 28일(월) 저녁 8시</b><br>온라인 줌 · 약 1시간 30분<br>오픈채팅방에 들어오시면 참여할 수 있습니다.</p>
+  <a class="fl-btn" href="https://open.kakao.com/o/gQVCIL1i" target="_blank" rel="noopener">오픈채팅방 들어가기</a>
+  <a class="fl-btn2" href="dokjeoting.html">강연과 프로그램 자세히 보기</a>
+  <div class="fl-foot">
+    <label><input type="checkbox" id="flToday"> 오늘 하루 보지 않기</label>
+    <button type="button" id="flClose" aria-label="강연 안내 닫기">닫기</button>
+  </div>
+</aside>
+<script>
+(function(){
+  var c=document.getElementById('flCard'); if(!c) return;
+  var K='flHideUntil', until=0;
+  try{ until=parseInt(localStorage.getItem(K)||'0',10)||0; }catch(e){}
+  if(Date.now()<until) return;
+  if(new Date()>new Date('2026-12-28T18:00:00+09:00')) return;
+  setTimeout(function(){ c.classList.add('show'); },1600);
+  document.getElementById('flClose').addEventListener('click',function(){
+    if(document.getElementById('flToday').checked){
+      var d=new Date(); d.setHours(24,0,0,0);
+      try{ localStorage.setItem(K,String(d.getTime())); }catch(e){}
+    }
+    c.classList.remove('show');
+  });
+})();
+</script>
 <!-- [신간 알림 카드] 2026-12-13 — 『직업의 해상도』 2027-01-01 출간 예정. 출간 뒤 문구를 「출간」으로 바꾸고 2027-01-31 이후 내린다. -->
 <style>
 .nb-card{position:fixed;left:20px;bottom:20px;z-index:890;width:320px;background:#16181d;color:#fff;border-radius:16px;box-shadow:0 12px 36px rgba(0,0,0,.28);padding:16px 16px 12px;display:none;font-family:inherit}
