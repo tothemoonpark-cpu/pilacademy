@@ -470,7 +470,9 @@
   .lightbox .lb-bar { position:fixed; top:0; left:0; right:0; z-index:3001; display:flex; align-items:center; gap:.8rem; padding:.7rem 4rem .7rem 1rem; background:rgba(0,0,0,.65); color:#fff; font-size:.85rem; text-align:left; }
   .lightbox .lb-toggle { background:#fff; color:#16181d; border:0; border-radius:999px; font-weight:700; font-size:.88rem; padding:.45rem .95rem; cursor:pointer; white-space:nowrap; font-family:inherit; }
   .lightbox .lb-hint { opacity:.8; }
-  @media (max-width:640px){ .lightbox .lb-hint { display:none; } .lightbox .lb-bar { padding-right:3.4rem; } }
+  .lightbox .lb-hint-m { display:none; }
+  @media (max-width:640px){ .lightbox .lb-hint { display:none; } .lightbox .lb-hint-m { display:inline; opacity:.85; font-size:.8rem; } .lightbox .lb-bar { padding-right:3.4rem; } }
+  @media (min-width:641px){ .reviews-grid { grid-template-columns:repeat(5,1fr); } }
   .rev img, .review-banner img { cursor:zoom-in; }
 </style>
 <!-- BREADCRUMB:AUTO:START -->
@@ -929,7 +931,7 @@
     </main>
 
     <div class="lightbox" id="reviewLightbox" onclick="if(event.target===this)closeReview()" role="dialog" aria-modal="true" aria-label="후기 이미지 확대 보기">
-        <div class="lb-bar"><button type="button" class="lb-toggle" id="lbToggle" onclick="toggleReviewSize(event)">원본 크기로 보기</button><span class="lb-hint">이미지를 누르거나 버튼을 누르면 원본 크기로 볼 수 있습니다</span></div>
+        <div class="lb-bar"><button type="button" class="lb-toggle" id="lbToggle" onclick="toggleReviewSize(event)">원본 크기로 보기</button><span class="lb-hint">이미지를 누르거나 버튼을 누르면 원본 크기로 볼 수 있습니다</span><span class="lb-hint-m">손가락으로 밀어서 이동</span></div>
         <button class="close" onclick="closeReview()" aria-label="닫기">&times;</button>
         <img id="reviewLightboxImg" src="" alt="후기 확대 이미지" data-nozoom onclick="toggleReviewSize(event)">
     </div>
@@ -992,10 +994,16 @@
             var vw = Math.max(280, window.innerWidth - 16);
             var fit = Math.min(vw, 1400);
             var base = nat && nat < fit ? Math.min(fit, Math.round(nat * 2.2)) : fit;
+            if (window.innerWidth <= 640 && nat > vw * 1.6) {
+                /* 휴대폰: 긴 후기(1910px)를 화면 폭에 맞추면 0.2배라 글자가 안 보인다 → 글자가 읽히는 크기로 열고 좌우로 밀어서 본다 */
+                base = nat >= 1200 ? 1150 : Math.min(nat, 560);
+            }
             var w = reviewFull ? Math.max(nat || 0, base) : base;
             img.style.width = w + 'px';
             img.style.cursor = reviewFull ? 'zoom-out' : 'zoom-in';
             document.getElementById('lbToggle').textContent = reviewFull ? '화면 폭에 맞추기' : '원본 크기로 보기';
+            var bx = document.getElementById('reviewLightbox');
+            bx.scrollLeft = Math.max(0, Math.round((bx.scrollWidth - bx.clientWidth) / 2)); /* 가로로 넓으면 가운데부터 보여 준다 */
         }
         function toggleReviewSize(e) {
             if (e) e.stopPropagation();
