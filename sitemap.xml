@@ -1039,4 +1039,8 @@
   <!-- [STORIES:AUTO] -->
   <url><loc>https://tothemoonpark-cpu.github.io/pilacademy/petloss-stories.html</loc><lastmod>2026-12-12</lastmod></url>
   <!-- [/STORIES:AUTO] -->
+  <url>
+    <loc>https://tothemoonpark-cpu.github.io/pilacademy/blog-latest.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
 </urlset>
