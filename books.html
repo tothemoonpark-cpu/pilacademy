@@ -849,6 +849,9 @@
                         </ul>
                     </div>
                     <p class="book__meta"><b>출판사</b> 파지트 · <b>계약</b> 2026년 6월 · <b>출간</b> 완료 · <b>대상</b> 중·고생 학부모, 청소년</p>
+                    <div class="book__actions">
+                        <button type="button" class="buy-button-outline" onclick="openPressModal6()">출간 기사 모음 <i data-lucide="newspaper" aria-hidden="true"></i></button>
+                    </div>
                 </div>
             </article>
         </section>
@@ -906,6 +909,17 @@
         <div class="footer-copy">© 2024–2026 박근필성장연구소 by 박근필. All rights reserved.<br>박근필성장연구소 대표 박근필 · 사업자등록번호 262-95-02242 · <a href="privacy.html" style="color:inherit;text-decoration:underline">개인정보처리방침</a> · <a href="resources.html" style="color:inherit;text-decoration:underline">자료실</a><br>여러분의 읽고 쓰고 말하는 삶을 응원합니다</div>
     </footer>
 
+    <div class="press-modal" id="pressModal6" role="dialog" aria-modal="true" aria-labelledby="pressModal6Title">
+      <div class="press-modal__box">
+        <button class="press-modal__close" type="button" onclick="closePressModal6()" aria-label="닫기">&times;</button>
+        <h3 class="press-modal__title" id="pressModal6Title">『직업의 해상도』<br>출간 기사</h3>
+        <p class="press-modal__sub">신간 출간을 보도한 기사입니다. 새 기사가 나오면 계속 추가합니다.</p>
+        <div class="press-modal__list">
+          <a href="https://www.segye.com/newsView/20261220504369" target="_blank" rel="noopener">세계일보 <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+
     <div class="press-modal" id="pressModal" role="dialog" aria-modal="true" aria-labelledby="pressModalTitle">
       <div class="press-modal__box">
         <button class="press-modal__close" type="button" onclick="closePressModal()" aria-label="닫기">&times;</button>
@@ -956,6 +970,10 @@
             var open = nav.classList.toggle('open');
             if (btn) btn.setAttribute('aria-expanded', open ? 'true' : 'false');
         }
+        function openPressModal6() { var m = document.getElementById('pressModal6'); if (m) m.classList.add('open'); }
+        function closePressModal6() { var m = document.getElementById('pressModal6'); if (m) m.classList.remove('open'); }
+        document.addEventListener('click', function(e) { if (e.target && e.target.id === 'pressModal6') closePressModal6(); });
+        document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closePressModal6(); });
         function openPressModal() { var m = document.getElementById('pressModal'); if (m) m.classList.add('open'); }
         function closePressModal() { var m = document.getElementById('pressModal'); if (m) m.classList.remove('open'); }
         document.addEventListener('click', function(e) { if (e.target && e.target.id === 'pressModal') closePressModal(); });
