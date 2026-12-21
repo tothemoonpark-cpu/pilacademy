@@ -175,7 +175,7 @@
     interviewsExact: interviewsExact,          // 정확 인원이 필요한 자리용
 
     // 수동 관리
-    books: 5,               // 출간 저서 (집필 중 제외)
+    books: 6,               // 출간 저서 (집필 중 제외)
     columnTotal: 389,       // 칼럼 누적 편수(내가 쓴 글 기준) — columns.html 헤더·author.html columnData 와 같은 값. 2026-11-02 장부161
     columnOutlets: 26,      // ⭐ **「현재 연재 중」 매체 수** — 2026-09-03 세계일보 「펫 상실학 개론」 연재 시작으로 25→26
                             // ⛔ columns.html 의 「30개 매체 319편」과 다른 축이다(그쪽은 **누적 게재** 매체).
