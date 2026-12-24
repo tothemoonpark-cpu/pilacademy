@@ -1,8 +1,9 @@
-name: 팟캐스트·블로그 목록 매일 갱신
+name: 팟캐스트·블로그 목록·반려동물 노트 매일 갱신
 on:
   schedule:
     - cron: '23 13 * * *'
     - cron: '41 23 * * *'
+    - cron: '7 15 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,8 +12,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - id: note
+        continue-on-error: true
+        run: bash .github/daily/note/run.sh
       - run: python3 .github/daily/update.py
       - run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add podcast.html index_blog-latest.html
-          git diff --cached --quiet || (git commit -m "팟캐스트·블로그 목록 자동 갱신" && git pull --rebase origin main && git push)
+          git add -A
+          git diff --cached --quiet || (git commit -m "팟캐스트·블로그 목록·반려동물 노트 자동 갱신" && git pull --rebase origin main && git push)
+      - if: steps.note.outcome == 'failure'
+        run: exit 1
