@@ -1,0 +1,18 @@
+name: 팟캐스트·블로그 목록 매일 갱신
+on:
+  schedule:
+    - cron: '23 13 * * *'
+    - cron: '41 23 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/daily/update.py
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add podcast.html index_blog-latest.html
+          git diff --cached --quiet || (git commit -m "팟캐스트·블로그 목록 자동 갱신" && git pull --rebase origin main && git push)
