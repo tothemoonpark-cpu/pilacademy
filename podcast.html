@@ -332,6 +332,33 @@
   header .nav-drop .nav-caret{display:none;}
 }
 </style>
+<style id="quickbarCss">/* 하단 문의 막대 모양 — pil.css 를 부르지 않는 쪽 전용(2026-12-25) */
+.pil-quickbar{position:fixed;left:0;right:0;bottom:0;z-index:900;
+display:flex;align-items:center;justify-content:center;gap:.9rem;flex-wrap:wrap;
+padding:.7rem 1rem;background:rgba(22,24,29,.95);color:#fff;
+transform:translateY(110%);transition:transform .25s ease;
+box-shadow:0 -4px 18px rgba(0,0,0,.18)}
+.pil-quickbar.on{transform:translateY(0)}
+.pil-quickbar .pq-txt{font-size:0.92rem;line-height:1.5}
+.pil-quickbar .pq-btns{display:flex;gap:.5rem;flex-shrink:0}
+.pil-quickbar a{text-decoration:none;font-weight:700;font-size:0.9rem;
+padding:.5rem 1rem;border-radius:999px;line-height:1.4;white-space:nowrap}
+.pil-quickbar .pq-main{background:#2bb7ac;color:#fff}
+.pil-quickbar .pq-sub{background:rgba(255,255,255,.14);color:#fff}
+.pil-quickbar .pq-main:hover{background:#25a99f}
+.pil-quickbar .pq-sub:hover{background:rgba(255,255,255,.26)}
+@media(max-width:600px){
+.pil-quickbar{gap:.45rem;padding:.55rem .7rem;flex-wrap:nowrap}
+.pil-quickbar .pq-txt{display:none}
+.pil-quickbar .pq-btns{width:100%;justify-content:center}
+.pil-quickbar a{font-size:0.86rem;padding:.55rem .9rem;flex:0 1 auto;
+overflow:hidden;text-overflow:ellipsis}
+}
+@media(max-width:360px){
+.pil-quickbar a{font-size:0.8rem;padding:.5rem .7rem}
+}
+@media print{ .pil-quickbar{display:none!important} }
+</style>
 </head>
 <body>
 <!-- [SKIP:AUTO] --><style>.pil-skip{position:absolute;left:-9999px;top:0;z-index:9999;background:#16181d;color:#fff;padding:10px 16px;border-radius:0 0 8px 0;font-weight:700}.pil-skip:focus{left:0}</style><a class="pil-skip" href="#main-content">본문 바로가기</a>
