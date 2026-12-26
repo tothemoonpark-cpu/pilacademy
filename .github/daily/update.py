@@ -22,3 +22,7 @@ try:
     new = s[:i] + '\n'.join(f'      <li><a href="{html.escape(u)}">{html.escape(t)}</a></li>' for t, u in I) + '\n' + s[j:]
     if new != s: open(f, 'w', encoding='utf-8').write(re.sub(r'업데이트: \d{4}-\d\d-\d\d', '업데이트: ' + now.strftime('%Y-%m-%d'), new)); print('블로그 목록 갱신', len(I))
 except Exception as x: print('블로그 목록은 건너뜀', x)
+try:  # 261226 글자 형식 사이트맵: 구글 서치콘솔이 sitemap.xml 을 계속 못 가져가 같은 주소를 sitemap.txt 로도 낸다
+    U = re.findall(r'<loc>([^<]+)</loc>', open('sitemap.xml', encoding='utf-8').read()); assert len(U) > 100
+    open('sitemap.txt', 'w', encoding='utf-8').write('\n'.join(U) + '\n')
+except Exception as x: print('sitemap.txt 건너뜀', x)

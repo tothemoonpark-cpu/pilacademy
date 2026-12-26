@@ -30,6 +30,7 @@ User-agent: Yeti
 Allow: /
 
 Sitemap: https://tothemoonpark-cpu.github.io/pilacademy/sitemap.xml
+Sitemap: https://tothemoonpark-cpu.github.io/pilacademy/sitemap.txt
 
 # LLM 요약본 (llms.txt)
 # ⛔ robots.txt 의 Sitemap: 지시어는 XML 사이트맵 전용이라 llms.txt 를 넣으면 오류가 난다.
