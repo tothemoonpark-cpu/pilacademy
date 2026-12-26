@@ -363,11 +363,16 @@ AI가 대신하지 못하는 것은 경험에서 나온 판단, 맥락을 읽는
 - 최신 실적은 항상 author.html을 기준으로 삼을 것.
 
 <!-- [NOTES:AUTO] -->
-## 수의사의 반려동물 노트 — 글 한 편씩 (801편)
+## 수의사의 반려동물 노트 — 글 한 편씩 (806편)
+- [강아지] 강아지 빗질 횟수는 털 종류에 따라 달라요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261227_1-1.html
+- [고양이] 아픈 고양이에게 이유식을 줄 때는 양파·마늘 가루가 들었는지 확인해요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261227_1-2.html
+- [펫로스] 새 반려동물을 맞는 일은 서두르지 않아도 돼요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261227_1-3.html
+- [쉼터] 쉼터의 글에는 누구나 댓글과 답글을 달 수 있어요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261227_1-4.html
 - [강아지] 강아지 목욕 때 얼굴은 젖은 수건으로 닦아요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261226_1-1.html
 - [고양이] 고양이 화장실은 꼭 옮겨야 하면 하루에 조금씩 옮겨요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261226_1-2.html
 - [펫로스] 반려동물을 떠나보낸 뒤에는 울어도 괜찮아요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261226_1-3.html
 - [쉼터] 쉼터에 올린 글은 삭제 비밀번호로 직접 지울 수 있어요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261226_1-4.html
+- [긴 글] 아이가 아직 곁에 있는데 벌써 슬퍼도 괜찮습니다, 수의사가 알려 드립니다: https://tothemoonpark-cpu.github.io/pilacademy/notes/b261226_q.html
 - [긴 글] 성탄절에 떠난 아이 생각에 슬픔이 다시 밀려와도 괜찮습니다, 수의사가 알려 드립니다: https://tothemoonpark-cpu.github.io/pilacademy/notes/b261225_q.html
 - [긴 글] 마지막 결정이 너무 무거워도 혼자 다 정하지 않아도 괜찮습니다, 수의사가 알려 드립니다: https://tothemoonpark-cpu.github.io/pilacademy/notes/b261224_q.html
 - [강아지] 먼 길을 갈 때는 출발 전에 가볍게 먹이고 이동 중에는 먹이지 않아요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261223_1-1.html
