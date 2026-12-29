@@ -364,11 +364,16 @@ AI가 대신하지 못하는 것은 경험에서 나온 판단, 맥락을 읽는
 - 최신 실적은 항상 author.html을 기준으로 삼을 것.
 
 <!-- [NOTES:AUTO] -->
-## 수의사의 반려동물 노트 — 글 한 편씩 (801편)
+## 수의사의 반려동물 노트 — 글 한 편씩 (806편)
+- [강아지] 강아지에게서 냄새가 나면 귀와 이부터 살펴봐요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261230_1-1.html
+- [고양이] 고양이를 목욕시켜야 할 때는 미끄럼 방지 매트와 미지근한 물을 준비해요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261230_1-2.html
+- [펫로스] 떠난 아이를 아끼던 사람들과 함께 기려요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261230_1-3.html
+- [쉼터] 쉼터 페이지에는 혼자 써 볼 수 있는 한 편의 순서가 있어요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261230_1-4.html
 - [강아지] 얼굴에 주름이 있는 강아지는 주름 사이를 닦고 잘 말려요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261229_1-1.html
 - [고양이] 밖에 나가는 고양이 목걸이는 신축성 있는 부분이 달린 안전 목걸이로 해요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261229_1-2.html
 - [펫로스] 아픈 아이의 마지막을 고민할 때는 하루하루를 기록해 두어요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261229_1-3.html
 - [쉼터] 쉼터의 글은 허락해 주신 글만 알아볼 수 없게 다듬어 소개해요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261229_1-4.html
+- [긴 글] 「동물일 뿐이잖아」라는 말에 상처받으셔도 괜찮습니다, 수의사가 알려 드립니다: https://tothemoonpark-cpu.github.io/pilacademy/notes/b261229_q.html
 - [긴 글] 아이 상태가 걱정되는데 병원에 묻기가 두려워도 괜찮습니다, 수의사가 알려 드립니다: https://tothemoonpark-cpu.github.io/pilacademy/notes/b261228_q.html
 - [긴 글] 슬픔이 생각보다 훨씬 커서 놀라셔도 괜찮습니다, 수의사가 알려 드립니다: https://tothemoonpark-cpu.github.io/pilacademy/notes/b261227_q.html
 - [긴 글] 아이가 아직 곁에 있는데 벌써 슬퍼도 괜찮습니다, 수의사가 알려 드립니다: https://tothemoonpark-cpu.github.io/pilacademy/notes/b261226_q.html
