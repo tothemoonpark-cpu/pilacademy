@@ -51,14 +51,18 @@
       var box = s.querySelector(':scope > .wrap') || s;
       if (box.scrollHeight < Math.max(1000, vh * 1.15)) return;
       var id = s.id || (s.id = 'pf-sec-' + i), h = s.querySelector('h2,h3'), name = s.getAttribute('data-toc') || (h ? h.textContent.trim() : '이 부분');
-      box.classList.add('pf-clip'); box.style.maxHeight = limit + 'px'; box.style.setProperty('--pf-bg', bgOf(s));
+      /* 영상이 잘리지 않게: 접히는 높이 안에 영상(iframe·video)이 걸리면 영상 아래 260px 까지는 보이게 한다 (2026-12-29) */
+      var lim = limit, bt = box.getBoundingClientRect().top;
+      [].slice.call(box.querySelectorAll('iframe,video')).forEach(function (m) { var r = (m.closest('.bw-video') || m).getBoundingClientRect(); if (r.height && r.top - bt < lim + 40) lim = Math.max(lim, Math.round(r.bottom - bt) + 260); });
+      if (box.scrollHeight - lim < 300) return;
+      box.classList.add('pf-clip'); box.style.maxHeight = lim + 'px'; box.style.setProperty('--pf-bg', bgOf(s));
       var bar = document.createElement('div'); bar.className = 'pf-bar';
       var b = document.createElement('button'); b.type = 'button'; b.className = 'pf-btn'; b.setAttribute('aria-expanded', 'false');
       if (!box.id) box.id = id + '-body'; b.setAttribute('aria-controls', box.id);
       var label = '이어서 보기'; b.textContent = label; b.setAttribute('aria-label', name + ' — 이어서 보기');
       bar.appendChild(b); box.parentNode.insertBefore(bar, box.nextSibling);
       function open(noScroll) { if (b.getAttribute('aria-expanded') === 'true') return; box.classList.remove('pf-clip'); box.style.maxHeight = ''; box.scrollTop = 0; b.setAttribute('aria-expanded', 'true'); b.textContent = '접기'; b.setAttribute('aria-label', name + ' — 접기'); }
-      function close() { box.classList.add('pf-clip'); box.style.maxHeight = limit + 'px'; b.setAttribute('aria-expanded', 'false'); b.textContent = label; b.setAttribute('aria-label', name + ' — 이어서 보기'); s.scrollIntoView({ block: 'start' }); }
+      function close() { box.classList.add('pf-clip'); box.style.maxHeight = lim + 'px'; b.setAttribute('aria-expanded', 'false'); b.textContent = label; b.setAttribute('aria-label', name + ' — 이어서 보기'); s.scrollIntoView({ block: 'start' }); }
       b.addEventListener('click', function () { b.getAttribute('aria-expanded') === 'true' ? close() : open(); });
       box.addEventListener('scroll', function () { if (box.scrollTop > 0) open(); });          /* 찾기(Ctrl+F)·탭 이동으로 가려진 곳에 닿으면 펼친다 */
       box.addEventListener('focusin', function (e) { if (b.getAttribute('aria-expanded') !== 'true' && e.target.getBoundingClientRect().top > box.getBoundingClientRect().top + limit - 40) open(); });
