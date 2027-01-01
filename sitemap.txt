@@ -890,4 +890,5 @@ https://tothemoonpark-cpu.github.io/pilacademy/petloss-stories.html
 https://tothemoonpark-cpu.github.io/pilacademy/index_blog-latest.html
 https://tothemoonpark-cpu.github.io/pilacademy/seollal-care-sheet.html
 https://tothemoonpark-cpu.github.io/pilacademy/medicine-log-sheet.html
+https://tothemoonpark-cpu.github.io/pilacademy/weight-log-sheet.html
 https://tothemoonpark-cpu.github.io/pilacademy/career-try-sheet.html
