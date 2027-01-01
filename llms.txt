@@ -365,11 +365,16 @@ AI가 대신하지 못하는 것은 경험에서 나온 판단, 맥락을 읽는
 - 최신 실적은 항상 author.html을 기준으로 삼을 것.
 
 <!-- [NOTES:AUTO] -->
-## 수의사의 반려동물 노트 — 글 한 편씩 (840편)
+## 수의사의 반려동물 노트 — 글 한 편씩 (845편)
+- [강아지] 발효 중인 빵 반죽은 강아지가 먹지 못하게 치워 두어요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n270102_1-1.html
+- [고양이] 고양이 발은 하루에 한 번 젖은 천으로 닦아 줘요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n270102_1-2.html
+- [펫로스] 마지막보다 함께한 날들이 더 자주 떠오르는 것도 나아지고 있다는 신호예요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n270102_1-3.html
+- [쉼터] 쉼터는 돈이 들지 않고 광고도 없어요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n270102_1-4.html
 - [강아지] 새해에는 일주일에 한 번 강아지 입술을 들어 이와 잇몸을 살펴요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n270101_1-1.html
 - [고양이] 새해에는 고양이 검진 날짜를 정해요, 한 해에 한 번 이상: https://tothemoonpark-cpu.github.io/pilacademy/notes/n270101_1-2.html
 - [펫로스] 반려동물 없이 맞는 새해 첫날, 그 아이의 기억을 하루에 넣어요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n270101_1-3.html
 - [쉼터] 새해 첫날, 떠난 아이에게 새해 인사를 쉼터에 남길 수 있어요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n270101_1-4.html
+- [긴 글] 새해가 되어도 슬픔이 그대로여도 괜찮습니다, 수의사가 알려 드립니다: https://tothemoonpark-cpu.github.io/pilacademy/notes/b270101_q.html
 - [강아지] 강아지 털이 군데군데 휑하게 빠지거나 피부가 붉으면 병원에서 살펴봐요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261231_1-1.html
 - [고양이] 고양이 빗질은 일주일에 한두 번, 나이 들수록 더 도움이 돼요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261231_1-2.html
 - [펫로스] 떠난 아이에게 하고 싶었던 말을 편지로 써요: https://tothemoonpark-cpu.github.io/pilacademy/notes/n261231_1-3.html
